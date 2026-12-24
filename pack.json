@@ -2,7 +2,7 @@
 	"id": "dungeon-to-dungeon",
 	"title": "Dungeon to Dungeon",
 	"author": "mortenebak",
-	"version": "0.2.0",
+	"version": "0.3.0",
 	"license": "CC-BY-4.0",
 	"website": "https://github.com/mortenebak/wowf-dungeon-to-dungeon",
 	"notes": "Community addon for Polestar: an Alliance tank route from dungeon to dungeon, level 13 to 60."
