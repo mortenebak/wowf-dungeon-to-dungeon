@@ -9,12 +9,13 @@ keywords dungeon, dungeons, tank, warrior, druid, group, instance
 why Five dungeons with bigger gaps: expect to quest between the doors.
 next dungeon-to-dungeon/5-alcaz-prison-to-level-60
 
-step Quest in Arathi Highlands to level 38.6
+step Quest in Arathi Highlands to level 38, 60% XP
   zone map 1417    # Arathi Highlands
   when level<38.6
   tip Bring the Light opens at 39.
-  tip Next up at level 39: more quests for Razorfen Downs. For your level, open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39) and come back at 38.6.
-  tip Rather stay inside? Repeat The Drowned City: about 5 runs from 38 to 38.6 (an estimate).
+  tip Open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39). Come back here at level 38, 60% XP.
+  tip Goal: more quests for Razorfen Downs at level 39.
+  tip Rather stay inside? Repeat The Drowned City: about 5 runs from level 38 to level 38, 60% XP (an estimate).
   goto 45.7,46.1 "Refuge Pointe" r 80 live optional
   level 38.6
 
@@ -22,8 +23,9 @@ step Quest in Desolace to level 39
   zone map 1443    # Desolace
   when level<39
   tip Bring the Light opens at 39.
-  tip Next up at level 39: more quests for Razorfen Downs. For your level, open Polestar's guide "Desolace" (38-39) and come back at 39.
-  tip Rather stay inside? Repeat The Drowned City: about 4 runs from 38.6 to 39 (an estimate).
+  tip Open Polestar's guide "Desolace" (38-39). Come back here at level 39.
+  tip Goal: more quests for Razorfen Downs at level 39.
+  tip Rather stay inside? Repeat The Drowned City: about 4 runs from level 38, 60% XP to level 39 (an estimate).
   goto 64.7,10.5 "Nijel's Point" r 80 live optional
   level 39
 
@@ -39,27 +41,30 @@ step Myriam Moonsinger
   zone map 1413    # The Barrens
   accept 6626 "A Host of Evil" npc 12866 @49,95 map 1413 live
 
-step Quest in Arathi Highlands to level 38.6
+step Quest in Arathi Highlands to level 38, 60% XP
   zone map 1417    # Arathi Highlands
   when level<38.6
-  tip Next up at level 39.8: Razorfen Downs. For your level, open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39) and come back at 38.6.
-  tip Rather stay inside? Repeat The Drowned City: about 5 runs from 38 to 38.6 (an estimate).
+  tip Open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39). Come back here at level 38, 60% XP.
+  tip Goal: Razorfen Downs at level 39, 80% XP.
+  tip Rather stay inside? Repeat The Drowned City: about 5 runs from level 38 to level 38, 60% XP (an estimate).
   goto 45.7,46.1 "Refuge Pointe" r 80 live optional
   level 38.6
 
-step Quest in Desolace to level 39.2
+step Quest in Desolace to level 39, 20% XP
   zone map 1443    # Desolace
   when level<39.2
-  tip Next up at level 39.8: Razorfen Downs. For your level, open Polestar's guide "Desolace" (38-39) and come back at 39.2.
-  tip Rather stay inside? Repeat The Drowned City: about 5 runs from 38.6 to 39.2 (an estimate).
+  tip Open Polestar's guide "Desolace" (38-39). Come back here at level 39, 20% XP.
+  tip Goal: Razorfen Downs at level 39, 80% XP.
+  tip Rather stay inside? Repeat The Drowned City: about 5 runs from level 38, 60% XP to level 39, 20% XP (an estimate).
   goto 64.7,10.5 "Nijel's Point" r 80 live optional
   level 39.2
 
-step Quest in Stranglethorn Vale to level 39.8
+step Quest in Stranglethorn Vale to level 39, 80% XP
   zone map 1434    # Stranglethorn Vale
   when level<39.8
-  tip Next up at level 39.8: Razorfen Downs. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 39.8.
-  tip Rather stay inside? Repeat The Drowned City: about 6 runs from 39.2 to 39.8 (an estimate).
+  tip Open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41). Come back here at level 39, 80% XP.
+  tip Goal: Razorfen Downs at level 39, 80% XP.
+  tip Rather stay inside? Repeat The Drowned City: about 6 runs from level 39, 20% XP to level 39, 80% XP (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 39.8
 
@@ -159,27 +164,30 @@ step Ashe Amberhall
   turnin 94907 "A Small Favor" npc 257591 @66.7,81.1 map 2548 live
   accept 94984 "Tome of Twilight" npc 257591 @66.7,81.1 map 2548 live
 
-step Quest in Desolace to level 39.2
+step Quest in Desolace to level 39, 20% XP
   zone map 1443    # Desolace
   when level<39.2
-  tip Next up at level 43: Krol'dok Stronghold. For your level, open Polestar's guide "Desolace" (38-39) and come back at 39.2.
-  tip Rather stay inside? Repeat Razorfen Downs: about 2 runs from 39 to 39.2 (an estimate).
+  tip Open Polestar's guide "Desolace" (38-39). Come back here at level 39, 20% XP.
+  tip Goal: Krol'dok Stronghold at level 43.
+  tip Rather stay inside? Repeat Razorfen Downs: about 2 runs from level 39 to level 39, 20% XP (an estimate).
   goto 64.7,10.5 "Nijel's Point" r 80 live optional
   level 39.2
 
-step Quest in Stranglethorn Vale to level 41.5
+step Quest in Stranglethorn Vale to level 41, 50% XP
   zone map 1434    # Stranglethorn Vale
   when level<41.5
-  tip Next up at level 43: Krol'dok Stronghold. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 41.5.
-  tip Rather stay inside? Repeat Razorfen Downs: about 21 runs from 39.2 to 41.5 (an estimate).
+  tip Open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41). Come back here at level 41, 50% XP.
+  tip Goal: Krol'dok Stronghold at level 43.
+  tip Rather stay inside? Repeat Razorfen Downs: about 21 runs from level 39, 20% XP to level 41, 50% XP (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 41.5
 
 step Quest in Riverglades to level 43
   zone map 2548    # Riverglades
   when level<43
-  tip Next up at level 43: Krol'dok Stronghold. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 43.
-  tip Rather stay inside? Repeat Razorfen Downs: about 18 runs from 41.5 to 43 (an estimate).
+  tip Open Polestar's guide "Riverglades" (42-45). Come back here at level 43.
+  tip Goal: Krol'dok Stronghold at level 43.
+  tip Rather stay inside? Repeat Razorfen Downs: about 18 runs from level 41, 50% XP to level 43 (an estimate).
   goto 60.6,81.5 "Farholde Keep" r 80 live optional
   level 43
 
@@ -263,19 +271,21 @@ step Hammertoe Grez
   turnin 721 "A Sign of Hope" npc 2909 @37.8,10.6 map 1418 live
   accept 722 "Amulet of Secrets" npc 2909 @37.8,10.6 map 1418 live
 
-step Quest in Stranglethorn Vale to level 41.5
+step Quest in Stranglethorn Vale to level 41, 50% XP
   zone map 1434    # Stranglethorn Vale
   when level<41.5
-  tip Next up at level 43.2: Uldaman. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 41.5.
-  tip Rather stay inside? Repeat Krol'dok Stronghold: about 16 runs from 39.2 to 41.5 (an estimate).
+  tip Open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41). Come back here at level 41, 50% XP.
+  tip Goal: Uldaman at level 43, 20% XP.
+  tip Rather stay inside? Repeat Krol'dok Stronghold: about 16 runs from level 39, 20% XP to level 41, 50% XP (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 41.5
 
-step Quest in Riverglades to level 43.2
+step Quest in Riverglades to level 43, 20% XP
   zone map 2548    # Riverglades
   when level<43.2
-  tip Next up at level 43.2: Uldaman. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 43.2.
-  tip Rather stay inside? Repeat Krol'dok Stronghold: about 14 runs from 41.5 to 43.2 (an estimate).
+  tip Open Polestar's guide "Riverglades" (42-45). Come back here at level 43, 20% XP.
+  tip Goal: Uldaman at level 43, 20% XP.
+  tip Rather stay inside? Repeat Krol'dok Stronghold: about 14 runs from level 41, 50% XP to level 43, 20% XP (an estimate).
   goto 60.6,81.5 "Farholde Keep" r 80 live optional
   level 43.2
 
@@ -343,19 +353,21 @@ step Prospector Ironband
   zone map 1432    # Loch Modan
   turnin 704 "Agmond's Fate" npc 1344 @65.9,65.6 map 1432 live
 
-step Quest in Stranglethorn Vale to level 41.5
+step Quest in Stranglethorn Vale to level 41, 50% XP
   zone map 1434    # Stranglethorn Vale
   when level<41.5
-  tip Next up at level 43.2: Uldaman, second run. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 41.5.
-  tip Rather stay inside? Repeat Uldaman: about 15 runs from 39.2 to 41.5 (an estimate).
+  tip Open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41). Come back here at level 41, 50% XP.
+  tip Goal: Uldaman, second run at level 43, 20% XP.
+  tip Rather stay inside? Repeat Uldaman: about 15 runs from level 39, 20% XP to level 41, 50% XP (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 41.5
 
-step Quest in Riverglades to level 43.2
+step Quest in Riverglades to level 43, 20% XP
   zone map 2548    # Riverglades
   when level<43.2
-  tip Next up at level 43.2: Uldaman, second run. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 43.2.
-  tip Rather stay inside? Repeat Uldaman: about 13 runs from 41.5 to 43.2 (an estimate).
+  tip Open Polestar's guide "Riverglades" (42-45). Come back here at level 43, 20% XP.
+  tip Goal: Uldaman, second run at level 43, 20% XP.
+  tip Rather stay inside? Repeat Uldaman: about 13 runs from level 41, 50% XP to level 43, 20% XP (an estimate).
   goto 60.6,81.5 "Farholde Keep" r 80 live optional
   level 43.2
 
@@ -420,24 +432,27 @@ step Tran'rek
 step Quest in Riverglades to level 45
   zone map 2548    # Riverglades
   when level<45
-  tip Next up at level 46.1: Zul'Farrak. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 45.
-  tip Rather stay inside? Repeat Uldaman: about 24 runs from 42.1 to 45 (an estimate).
+  tip Open Polestar's guide "Riverglades" (42-45). Come back here at level 45.
+  tip Goal: Zul'Farrak at level 46, 10% XP.
+  tip Rather stay inside? Repeat Uldaman: about 24 runs from level 42, 10% XP to level 45 (an estimate).
   goto 60.6,81.5 "Farholde Keep" r 80 live optional
   level 45
 
-step Quest in Badlands to level 45.7
+step Quest in Badlands to level 45, 70% XP
   zone map 1418    # Badlands
   when level<45.7
-  tip Next up at level 46.1: Zul'Farrak. For your level, open Polestar's guide "Badlands" (45-46) and come back at 45.7.
-  tip Rather stay inside? Repeat Uldaman: about 7 runs from 45 to 45.7 (an estimate).
+  tip Open Polestar's guide "Badlands" (45-46). Come back here at level 45, 70% XP.
+  tip Goal: Zul'Farrak at level 46, 10% XP.
+  tip Rather stay inside? Repeat Uldaman: about 7 runs from level 45 to level 45, 70% XP (an estimate).
   goto 53.4,43.4 "the Badlands" r 80 live optional
   level 45.7
 
-step Quest in Feralas to level 46.1
+step Quest in Feralas to level 46, 10% XP
   zone map 1444    # Feralas
   when level<46.1
-  tip Next up at level 46.1: Zul'Farrak. For your level, open Polestar's guide "Feralas" (45-46) and come back at 46.1.
-  tip Rather stay inside? Repeat Uldaman: about 4 runs from 45.7 to 46.1 (an estimate).
+  tip Open Polestar's guide "Feralas" (45-46). Come back here at level 46, 10% XP.
+  tip Goal: Zul'Farrak at level 46, 10% XP.
+  tip Rather stay inside? Repeat Uldaman: about 4 runs from level 45, 70% XP to level 46, 10% XP (an estimate).
   goto 30.2,43.2 "Feathermoon Stronghold" r 80 live optional
   level 46.1
 
@@ -511,32 +526,36 @@ step Cavindra
 step Quest in Riverglades to level 45
   zone map 2548    # Riverglades
   when level<45
-  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 45.
-  tip Rather stay inside? Repeat Zul'Farrak: about 8 runs from 44.1 to 45 (an estimate).
+  tip Open Polestar's guide "Riverglades" (42-45). Come back here at level 45.
+  tip Goal: Maraudon at level 48, 10% XP.
+  tip Rather stay inside? Repeat Zul'Farrak: about 8 runs from level 44, 10% XP to level 45 (an estimate).
   goto 60.6,81.5 "Farholde Keep" r 80 live optional
   level 45
 
-step Quest in Badlands to level 45.7
+step Quest in Badlands to level 45, 70% XP
   zone map 1418    # Badlands
   when level<45.7
-  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Badlands" (45-46) and come back at 45.7.
-  tip Rather stay inside? Repeat Zul'Farrak: about 7 runs from 45 to 45.7 (an estimate).
+  tip Open Polestar's guide "Badlands" (45-46). Come back here at level 45, 70% XP.
+  tip Goal: Maraudon at level 48, 10% XP.
+  tip Rather stay inside? Repeat Zul'Farrak: about 7 runs from level 45 to level 45, 70% XP (an estimate).
   goto 53.4,43.4 "the Badlands" r 80 live optional
   level 45.7
 
-step Quest in Feralas to level 46.7
+step Quest in Feralas to level 46, 70% XP
   zone map 1444    # Feralas
   when level<46.7
-  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Feralas" (45-46) and come back at 46.7.
-  tip Rather stay inside? Repeat Zul'Farrak: about 10 runs from 45.7 to 46.7 (an estimate).
+  tip Open Polestar's guide "Feralas" (45-46). Come back here at level 46, 70% XP.
+  tip Goal: Maraudon at level 48, 10% XP.
+  tip Rather stay inside? Repeat Zul'Farrak: about 10 runs from level 45, 70% XP to level 46, 70% XP (an estimate).
   goto 30.2,43.2 "Feathermoon Stronghold" r 80 live optional
   level 46.7
 
-step Quest in Tanaris to level 48.1
+step Quest in Tanaris to level 48, 10% XP
   zone map 1446    # Tanaris
   when level<48.1
-  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Tanaris & South-west Azshara" (46-48) and come back at 48.1.
-  tip Rather stay inside? Repeat Zul'Farrak: about 15 runs from 46.7 to 48.1 (an estimate).
+  tip Open Polestar's guide "Tanaris & South-west Azshara" (46-48). Come back here at level 48, 10% XP.
+  tip Goal: Maraudon at level 48, 10% XP.
+  tip Rather stay inside? Repeat Zul'Farrak: about 15 runs from level 46, 70% XP to level 48, 10% XP (an estimate).
   goto 51,29.3 "Gadgetzan" r 80 live optional
   level 48.1
 

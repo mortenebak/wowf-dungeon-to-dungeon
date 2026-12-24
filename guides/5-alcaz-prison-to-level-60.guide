@@ -44,27 +44,30 @@ step Sully McCleary
   accept 95262 "The Secret Prison" npc 260271 @63.4,42.3 map 1445 live optional
   accept 96381 "A Bit of Wet Work" npc 260271 @63.4,42.3 map 1445 live
 
-step Quest in Searing Gorge to level 49.6
+step Quest in Searing Gorge to level 49, 60% XP
   zone map 1427    # Searing Gorge
   when level<49.6
-  tip Next up at level 50.9: Alcaz Prison. For your level, open Polestar's guide "Searing Gorge" (49-50) and come back at 49.6.
-  tip Rather stay inside? Repeat Maraudon: about 8 runs from 49 to 49.6 (an estimate).
+  tip Open Polestar's guide "Searing Gorge" (49-50). Come back here at level 49, 60% XP.
+  tip Goal: Alcaz Prison at level 50, 90% XP.
+  tip Rather stay inside? Repeat Maraudon: about 8 runs from level 49 to level 49, 60% XP (an estimate).
   goto 37.9,30.9 "Thorium Point" r 80 live optional
   level 49.6
 
-step Quest in Un'Goro Crater to level 50.3
+step Quest in Un'Goro Crater to level 50, 30% XP
   zone map 1449    # Un'Goro Crater
   when level<50.3
-  tip Next up at level 50.9: Alcaz Prison. For your level, open Polestar's guide "Tanaris & Un'Goro Crater" (50) and come back at 50.3.
-  tip Rather stay inside? Repeat Maraudon: about 9 runs from 49.6 to 50.3 (an estimate).
+  tip Open Polestar's guide "Tanaris & Un'Goro Crater" (50). Come back here at level 50, 30% XP.
+  tip Goal: Alcaz Prison at level 50, 90% XP.
+  tip Rather stay inside? Repeat Maraudon: about 9 runs from level 49, 60% XP to level 50, 30% XP (an estimate).
   goto 45.2,5.8 "Marshal's Refuge" r 80 live optional
   level 50.3
 
-step Quest in Felwood to level 50.9
+step Quest in Felwood to level 50, 90% XP
   zone map 1448    # Felwood
   when level<50.9
-  tip Next up at level 50.9: Alcaz Prison. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 50.9.
-  tip Rather stay inside? Repeat Maraudon: about 9 runs from 50.3 to 50.9 (an estimate).
+  tip Open Polestar's guide "Felwood & Feralas" (50-51). Come back here at level 50, 90% XP.
+  tip Goal: Alcaz Prison at level 50, 90% XP.
+  tip Rather stay inside? Repeat Maraudon: about 9 runs from level 50, 30% XP to level 50, 90% XP (an estimate).
   goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
   level 50.9
 
@@ -246,35 +249,39 @@ step Torwa Pathfinder
   turnin 9051 "Toxic Test" npc 9619 @27.5,42.7 map 1446 live
   accept 9053 "A Better Ingredient" npc 9619 @27.5,42.7 map 1446 live
 
-step Quest in Searing Gorge to level 49.6
+step Quest in Searing Gorge to level 49, 60% XP
   zone map 1427    # Searing Gorge
   when level<49.6
-  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Searing Gorge" (49-50) and come back at 49.6.
-  tip Rather stay inside? Repeat Alcaz Prison: about 6 runs from 49 to 49.6 (an estimate).
+  tip Open Polestar's guide "Searing Gorge" (49-50). Come back here at level 49, 60% XP.
+  tip Goal: Sunken Temple at level 52, 20% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 6 runs from level 49 to level 49, 60% XP (an estimate).
   goto 37.9,30.9 "Thorium Point" r 80 live optional
   level 49.6
 
-step Quest in Un'Goro Crater to level 50.3
+step Quest in Un'Goro Crater to level 50, 30% XP
   zone map 1449    # Un'Goro Crater
   when level<50.3
-  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Tanaris & Un'Goro Crater" (50) and come back at 50.3.
-  tip Rather stay inside? Repeat Alcaz Prison: about 7 runs from 49.6 to 50.3 (an estimate).
+  tip Open Polestar's guide "Tanaris & Un'Goro Crater" (50). Come back here at level 50, 30% XP.
+  tip Goal: Sunken Temple at level 52, 20% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 7 runs from level 49, 60% XP to level 50, 30% XP (an estimate).
   goto 45.2,5.8 "Marshal's Refuge" r 80 live optional
   level 50.3
 
 step Quest in Felwood to level 51
   zone map 1448    # Felwood
   when level<51
-  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
-  tip Rather stay inside? Repeat Alcaz Prison: about 7 runs from 50.3 to 51 (an estimate).
+  tip Open Polestar's guide "Felwood & Feralas" (50-51). Come back here at level 51.
+  tip Goal: Sunken Temple at level 52, 20% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 7 runs from level 50, 30% XP to level 51 (an estimate).
   goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
   level 51
 
-step Quest in Winterspring to level 52.2
+step Quest in Winterspring to level 52, 20% XP
   zone map 1452    # Winterspring
   when level<52.2
-  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 52.2.
-  tip Rather stay inside? Repeat Alcaz Prison: about 14 runs from 51 to 52.2 (an estimate).
+  tip Open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54). Come back here at level 52, 20% XP.
+  tip Goal: Sunken Temple at level 52, 20% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 14 runs from level 51 to level 52, 20% XP (an estimate).
   goto 62.3,36.6 "Everlook" r 80 live optional
   level 52.2
 
@@ -382,24 +389,27 @@ step Brohann Caskbelly
 step Quest in Felwood to level 51
   zone map 1448    # Felwood
   when level<51
-  tip Next up at level 54.7: Blackrock Depths. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
-  tip Rather stay inside? Repeat Alcaz Prison: about 3 runs from 50.7 to 51 (an estimate).
+  tip Open Polestar's guide "Felwood & Feralas" (50-51). Come back here at level 51.
+  tip Goal: Blackrock Depths at level 54, 70% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 3 runs from level 50, 70% XP to level 51 (an estimate).
   goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
   level 51
 
-step Quest in Winterspring to level 53.5
+step Quest in Winterspring to level 53, 50% XP
   zone map 1452    # Winterspring
   when level<53.5
-  tip Next up at level 54.7: Blackrock Depths. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
-  tip Rather stay inside? Repeat Alcaz Prison: about 30 runs from 51 to 53.5 (an estimate).
+  tip Open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54). Come back here at level 53, 50% XP.
+  tip Goal: Blackrock Depths at level 54, 70% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 30 runs from level 51 to level 53, 50% XP (an estimate).
   goto 62.3,36.6 "Everlook" r 80 live optional
   level 53.5
 
-step Quest in Burning Steppes to level 54.7
+step Quest in Burning Steppes to level 54, 70% XP
   zone map 1428    # Burning Steppes
   when level<54.7
-  tip Next up at level 54.7: Blackrock Depths. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.7.
-  tip Rather stay inside? Repeat Alcaz Prison: about 18 runs from 53.5 to 54.7 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54, 70% XP.
+  tip Goal: Blackrock Depths at level 54, 70% XP.
+  tip Rather stay inside? Repeat Alcaz Prison: about 18 runs from level 53, 50% XP to level 54, 70% XP (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54.7
 
@@ -453,24 +463,27 @@ step Ragnar Thunderbrew
 step Quest in Felwood to level 51
   zone map 1448    # Felwood
   when level<51
-  tip Next up at level 54.7: Blackrock Depths, second run. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
-  tip Rather stay inside? Repeat Blackrock Depths: about 3 runs from 50.7 to 51 (an estimate).
+  tip Open Polestar's guide "Felwood & Feralas" (50-51). Come back here at level 51.
+  tip Goal: Blackrock Depths, second run at level 54, 70% XP.
+  tip Rather stay inside? Repeat Blackrock Depths: about 3 runs from level 50, 70% XP to level 51 (an estimate).
   goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
   level 51
 
-step Quest in Winterspring to level 53.5
+step Quest in Winterspring to level 53, 50% XP
   zone map 1452    # Winterspring
   when level<53.5
-  tip Next up at level 54.7: Blackrock Depths, second run. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
-  tip Rather stay inside? Repeat Blackrock Depths: about 25 runs from 51 to 53.5 (an estimate).
+  tip Open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54). Come back here at level 53, 50% XP.
+  tip Goal: Blackrock Depths, second run at level 54, 70% XP.
+  tip Rather stay inside? Repeat Blackrock Depths: about 25 runs from level 51 to level 53, 50% XP (an estimate).
   goto 62.3,36.6 "Everlook" r 80 live optional
   level 53.5
 
-step Quest in Burning Steppes to level 54.7
+step Quest in Burning Steppes to level 54, 70% XP
   zone map 1428    # Burning Steppes
   when level<54.7
-  tip Next up at level 54.7: Blackrock Depths, second run. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.7.
-  tip Rather stay inside? Repeat Blackrock Depths: about 14 runs from 53.5 to 54.7 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54, 70% XP.
+  tip Goal: Blackrock Depths, second run at level 54, 70% XP.
+  tip Rather stay inside? Repeat Blackrock Depths: about 14 runs from level 53, 50% XP to level 54, 70% XP (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54.7
 
@@ -511,27 +524,30 @@ step Lorekeeper Nok
   zone map 1447    # Azshara
   accept 92066 "The Twin Bears" npc 249853 @41.3,20.1 map 1447 live
 
-step Quest in Winterspring to level 53.5
+step Quest in Winterspring to level 53, 50% XP
   zone map 1452    # Winterspring
   when level<53.5
-  tip Next up at level 55: Blackmaw Hold. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
-  tip Rather stay inside? Repeat Blackrock Depths: about 25 runs from 51 to 53.5 (an estimate).
+  tip Open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54). Come back here at level 53, 50% XP.
+  tip Goal: Blackmaw Hold at level 55.
+  tip Rather stay inside? Repeat Blackrock Depths: about 25 runs from level 51 to level 53, 50% XP (an estimate).
   goto 62.3,36.6 "Everlook" r 80 live optional
   level 53.5
 
-step Quest in Burning Steppes to level 54.4
+step Quest in Burning Steppes to level 54, 40% XP
   zone map 1428    # Burning Steppes
   when level<54.4
-  tip Next up at level 55: Blackmaw Hold. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
-  tip Rather stay inside? Repeat Blackrock Depths: about 11 runs from 53.5 to 54.4 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54, 40% XP.
+  tip Goal: Blackmaw Hold at level 55.
+  tip Rather stay inside? Repeat Blackrock Depths: about 11 runs from level 53, 50% XP to level 54, 40% XP (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54.4
 
 step Quest in Western Plaguelands to level 55
   zone map 1422    # Western Plaguelands
   when level<55
-  tip Next up at level 55: Blackmaw Hold. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 55.
-  tip Rather stay inside? Repeat Blackrock Depths: about 8 runs from 54.4 to 55 (an estimate).
+  tip Open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57). Come back here at level 55.
+  tip Goal: Blackmaw Hold at level 55.
+  tip Rather stay inside? Repeat Blackrock Depths: about 8 runs from level 54, 40% XP to level 55 (an estimate).
   goto 42.9,85.1 "Chillwind Camp" r 80 live optional
   level 55
 
@@ -582,35 +598,39 @@ step Azj'Tordin
   zone map 1444    # Feralas
   accept 7441 "Pusillin and the Elder Azj'Tordin" npc 14355 @76.9,37.4 map 1444 live
 
-step Quest in Un'Goro Crater to level 50.3
+step Quest in Un'Goro Crater to level 50, 30% XP
   zone map 1449    # Un'Goro Crater
   when level<50.3
-  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Tanaris & Un'Goro Crater" (50) and come back at 50.3.
-  tip Rather stay inside? Repeat Blackmaw Hold: about 3 runs from 50 to 50.3 (an estimate).
+  tip Open Polestar's guide "Tanaris & Un'Goro Crater" (50). Come back here at level 50, 30% XP.
+  tip Goal: Dire Maul at level 54.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 3 runs from level 50 to level 50, 30% XP (an estimate).
   goto 45.2,5.8 "Marshal's Refuge" r 80 live optional
   level 50.3
 
 step Quest in Felwood to level 51
   zone map 1448    # Felwood
   when level<51
-  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
-  tip Rather stay inside? Repeat Blackmaw Hold: about 6 runs from 50.3 to 51 (an estimate).
+  tip Open Polestar's guide "Felwood & Feralas" (50-51). Come back here at level 51.
+  tip Goal: Dire Maul at level 54.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 6 runs from level 50, 30% XP to level 51 (an estimate).
   goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
   level 51
 
-step Quest in Winterspring to level 53.5
+step Quest in Winterspring to level 53, 50% XP
   zone map 1452    # Winterspring
   when level<53.5
-  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
-  tip Rather stay inside? Repeat Blackmaw Hold: about 22 runs from 51 to 53.5 (an estimate).
+  tip Open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54). Come back here at level 53, 50% XP.
+  tip Goal: Dire Maul at level 54.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 22 runs from level 51 to level 53, 50% XP (an estimate).
   goto 62.3,36.6 "Everlook" r 80 live optional
   level 53.5
 
 step Quest in Burning Steppes to level 54
   zone map 1428    # Burning Steppes
   when level<54
-  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.
-  tip Rather stay inside? Repeat Blackmaw Hold: about 5 runs from 53.5 to 54 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54.
+  tip Goal: Dire Maul at level 54.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 5 runs from level 53, 50% XP to level 54 (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54
 
@@ -659,27 +679,30 @@ step Ragged John
   zone map 1428    # Burning Steppes
   accept 4866 "Mother's Milk" npc 9563 @65.1,23.7 map 1428 live
 
-step Quest in Winterspring to level 53.5
+step Quest in Winterspring to level 53, 50% XP
   zone map 1452    # Winterspring
   when level<53.5
-  tip Next up at level 55.7: Blackrock Spire. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
-  tip Rather stay inside? Repeat Dire Maul: about 16 runs from 51.7 to 53.5 (an estimate).
+  tip Open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54). Come back here at level 53, 50% XP.
+  tip Goal: Blackrock Spire at level 55, 70% XP.
+  tip Rather stay inside? Repeat Dire Maul: about 16 runs from level 51, 70% XP to level 53, 50% XP (an estimate).
   goto 62.3,36.6 "Everlook" r 80 live optional
   level 53.5
 
-step Quest in Burning Steppes to level 54.4
+step Quest in Burning Steppes to level 54, 40% XP
   zone map 1428    # Burning Steppes
   when level<54.4
-  tip Next up at level 55.7: Blackrock Spire. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
-  tip Rather stay inside? Repeat Dire Maul: about 9 runs from 53.5 to 54.4 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54, 40% XP.
+  tip Goal: Blackrock Spire at level 55, 70% XP.
+  tip Rather stay inside? Repeat Dire Maul: about 9 runs from level 53, 50% XP to level 54, 40% XP (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54.4
 
-step Quest in Western Plaguelands to level 55.7
+step Quest in Western Plaguelands to level 55, 70% XP
   zone map 1422    # Western Plaguelands
   when level<55.7
-  tip Next up at level 55.7: Blackrock Spire. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 55.7.
-  tip Rather stay inside? Repeat Dire Maul: about 13 runs from 54.4 to 55.7 (an estimate).
+  tip Open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57). Come back here at level 55, 70% XP.
+  tip Goal: Blackrock Spire at level 55, 70% XP.
+  tip Rather stay inside? Repeat Dire Maul: about 13 runs from level 54, 40% XP to level 55, 70% XP (an estimate).
   goto 42.9,85.1 "Chillwind Camp" r 80 live optional
   level 55.7
 
@@ -745,27 +768,30 @@ step Egan
   turnin 5281 "The Restless Souls" npc 11140 @11.4,26.5 map 1423 live
   accept 5282 "The Restless Souls" npc 11140 @11.4,26.5 map 1423 live
 
-step Quest in Burning Steppes to level 54.4
+step Quest in Burning Steppes to level 54, 40% XP
   zone map 1428    # Burning Steppes
   when level<54.4
-  tip Next up at level 58: Stratholme. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
-  tip Rather stay inside? Repeat Dire Maul: about 4 runs from 54 to 54.4 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54, 40% XP.
+  tip Goal: Stratholme at level 58.
+  tip Rather stay inside? Repeat Dire Maul: about 4 runs from level 54 to level 54, 40% XP (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54.4
 
 step Quest in Western Plaguelands to level 57
   zone map 1422    # Western Plaguelands
   when level<57
-  tip Next up at level 58: Stratholme. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 57.
-  tip Rather stay inside? Repeat Dire Maul: about 26 runs from 54.4 to 57 (an estimate).
+  tip Open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57). Come back here at level 57.
+  tip Goal: Stratholme at level 58.
+  tip Rather stay inside? Repeat Dire Maul: about 26 runs from level 54, 40% XP to level 57 (an estimate).
   goto 42.9,85.1 "Chillwind Camp" r 80 live optional
   level 57
 
 step Quest in Mount Hyjal to level 58
   zone map 1452    # Mount Hyjal
   when level<58
-  tip Next up at level 58: Stratholme. For your level, open Polestar's guide "Mount Hyjal" (57-59) and come back at 58.
-  tip Rather stay inside? Repeat Dire Maul: about 12 runs from 57 to 58 (an estimate).
+  tip Open Polestar's guide "Mount Hyjal" (57-59). Come back here at level 58.
+  tip Goal: Stratholme at level 58.
+  tip Rather stay inside? Repeat Dire Maul: about 12 runs from level 57 to level 58 (an estimate).
   goto 62.3,36.6 "Everlook, the way in" r 80 live optional
   level 58
 
@@ -811,27 +837,30 @@ step Eva Sarkhoff
   zone map 1422    # Western Plaguelands
   accept 5382 "Doctor Theolen Krastinov, the Butcher" npc 11216 @70.2,73.7 map 1422 live
 
-step Quest in Burning Steppes to level 54.4
+step Quest in Burning Steppes to level 54, 40% XP
   zone map 1428    # Burning Steppes
   when level<54.4
-  tip Next up at level 58: Scholomance. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
-  tip Rather stay inside? Repeat Dire Maul: about 4 runs from 54 to 54.4 (an estimate).
+  tip Open Polestar's guide "Blasted Lands & Burning Steppes" (54). Come back here at level 54, 40% XP.
+  tip Goal: Scholomance at level 58.
+  tip Rather stay inside? Repeat Dire Maul: about 4 runs from level 54 to level 54, 40% XP (an estimate).
   goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
   level 54.4
 
 step Quest in Western Plaguelands to level 57
   zone map 1422    # Western Plaguelands
   when level<57
-  tip Next up at level 58: Scholomance. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 57.
-  tip Rather stay inside? Repeat Stratholme: about 26 runs from 54.4 to 57 (an estimate).
+  tip Open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57). Come back here at level 57.
+  tip Goal: Scholomance at level 58.
+  tip Rather stay inside? Repeat Stratholme: about 26 runs from level 54, 40% XP to level 57 (an estimate).
   goto 42.9,85.1 "Chillwind Camp" r 80 live optional
   level 57
 
 step Quest in Mount Hyjal to level 58
   zone map 1452    # Mount Hyjal
   when level<58
-  tip Next up at level 58: Scholomance. For your level, open Polestar's guide "Mount Hyjal" (57-59) and come back at 58.
-  tip Rather stay inside? Repeat Stratholme: about 11 runs from 57 to 58 (an estimate).
+  tip Open Polestar's guide "Mount Hyjal" (57-59). Come back here at level 58.
+  tip Goal: Scholomance at level 58.
+  tip Rather stay inside? Repeat Stratholme: about 11 runs from level 57 to level 58 (an estimate).
   goto 62.3,36.6 "Everlook, the way in" r 80 live optional
   level 58
 
@@ -858,18 +887,20 @@ step Betina Bigglezink
   zone map 1423    # Eastern Plaguelands
   turnin 5529 "Plagued Hatchlings" npc 11035 @71.6,50 map 1423 live
 
-step Quest in Mount Hyjal to level 59.3
+step Quest in Mount Hyjal to level 59, 30% XP
   zone map 1452    # Mount Hyjal
   when level<59.3
-  tip Next up at level 60: the finish line. For your level, open Polestar's guide "Mount Hyjal" (57-59) and come back at 59.3.
-  tip Rather stay inside? Repeat Scholomance: about 26 runs from 57 to 59.3 (an estimate).
+  tip Open Polestar's guide "Mount Hyjal" (57-59). Come back here at level 59, 30% XP.
+  tip Goal: the finish line at level 60.
+  tip Rather stay inside? Repeat Scholomance: about 26 runs from level 57 to level 59, 30% XP (an estimate).
   goto 62.3,36.6 "Everlook, the way in" r 80 live optional
   level 59.3
 
 step Quest in Silithus to level 60
   zone map 1451    # Silithus
   when level<60
-  tip Next up at level 60: the finish line. For your level, open Polestar's guide "Silithus" (59-60) and come back at 60.
-  tip Rather stay inside? Repeat Scholomance: about 9 runs from 59.3 to 60 (an estimate).
+  tip Open Polestar's guide "Silithus" (59-60). Come back here at level 60.
+  tip Goal: the finish line at level 60.
+  tip Rather stay inside? Repeat Scholomance: about 9 runs from level 59, 30% XP to level 60 (an estimate).
   goto 50.6,34.4 "Cenarion Hold" r 80 live optional
   level 60
