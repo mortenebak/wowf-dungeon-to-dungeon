@@ -34,11 +34,12 @@ step Ebru
   zone map 1413    # The Barrens
   accept 1487 "Deviate Eradication" npc 5768 @46,35.7 map 1413 live
 
-step Quest in Loch Modan to level 20.5
+step Quest in Loch Modan to level 20, 50% XP
   zone map 1432    # Loch Modan
   when level<20.5
-  tip Next up at level 20.5: Wailing Caverns. For your level, open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22) and come back at 20.5.
-  tip Rather stay inside? Repeat The Deadmines: about 0 run from 21 to 20.5 (an estimate).
+  tip Open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22). Come back here at level 20, 50% XP.
+  tip Goal: Wailing Caverns at level 20, 50% XP.
+  tip Rather stay inside? Repeat The Deadmines: about 0 run from level 21 to level 20, 50% XP (an estimate).
   goto 33.9,51 "Thelsamar" r 80 live optional
   level 20.5
 
@@ -105,24 +106,27 @@ step Gershala Nightwhisper
 step Quest in Loch Modan to level 22
   zone map 1432    # Loch Modan
   when level<22
-  tip Next up at level 25.2: Blackfathom Deeps. For your level, open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22) and come back at 22.
-  tip Rather stay inside? Repeat Wailing Caverns: about 4 runs from 21.2 to 22 (an estimate).
+  tip Open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22). Come back here at level 22.
+  tip Goal: Blackfathom Deeps at level 25, 20% XP.
+  tip Rather stay inside? Repeat Wailing Caverns: about 4 runs from level 21, 20% XP to level 22 (an estimate).
   goto 33.9,51 "Thelsamar" r 80 live optional
   level 22
 
 step Quest in Darkshore to level 23
   zone map 1439    # Darkshore
   when level<23
-  tip Next up at level 25.2: Blackfathom Deeps. For your level, open Polestar's guide "Darkshore" (21-23) and come back at 23.
-  tip Rather stay inside? Repeat Wailing Caverns: about 5 runs from 22 to 23 (an estimate).
+  tip Open Polestar's guide "Darkshore" (21-23). Come back here at level 23.
+  tip Goal: Blackfathom Deeps at level 25, 20% XP.
+  tip Rather stay inside? Repeat Wailing Caverns: about 5 runs from level 22 to level 23 (an estimate).
   goto 36.3,45.6 "Auberdine" r 80 live optional
   level 23
 
-step Quest in Ashenvale to level 25.2
+step Quest in Ashenvale to level 25, 20% XP
   zone map 1440    # Ashenvale
   when level<25.2
-  tip Next up at level 25.2: Blackfathom Deeps. For your level, open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26) and come back at 25.2.
-  tip Rather stay inside? Repeat Wailing Caverns: about 14 runs from 23 to 25.2 (an estimate).
+  tip Open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26). Come back here at level 25, 20% XP.
+  tip Goal: Blackfathom Deeps at level 25, 20% XP.
+  tip Rather stay inside? Repeat Wailing Caverns: about 14 runs from level 23 to level 25, 20% XP (an estimate).
   goto 34.4,48 "Astranaar" r 80 live optional
   level 25.2
 
@@ -210,16 +214,18 @@ step Shylamiir
 step Quest in Darkshore to level 23
   zone map 1439    # Darkshore
   when level<23
-  tip Next up at level 26.1: The Stockade. For your level, open Polestar's guide "Darkshore" (21-23) and come back at 23.
-  tip Rather stay inside? Repeat Blackfathom Deeps: about 3 runs from 22.1 to 23 (an estimate).
+  tip Open Polestar's guide "Darkshore" (21-23). Come back here at level 23.
+  tip Goal: The Stockade at level 26, 10% XP.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 3 runs from level 22, 10% XP to level 23 (an estimate).
   goto 36.3,45.6 "Auberdine" r 80 live optional
   level 23
 
-step Quest in Ashenvale to level 26.1
+step Quest in Ashenvale to level 26, 10% XP
   zone map 1440    # Ashenvale
   when level<26.1
-  tip Next up at level 26.1: The Stockade. For your level, open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26) and come back at 26.1.
-  tip Rather stay inside? Repeat Blackfathom Deeps: about 12 runs from 23 to 26.1 (an estimate).
+  tip Open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26). Come back here at level 26, 10% XP.
+  tip Goal: The Stockade at level 26, 10% XP.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 12 runs from level 23 to level 26, 10% XP (an estimate).
   goto 34.4,48 "Astranaar" r 80 live optional
   level 26.1
 
@@ -319,24 +325,27 @@ step Rethiel the Greenwarden
 step Quest in Ashenvale to level 26
   zone map 1440    # Ashenvale
   when level<26
-  tip Next up at level 28.1: Excavation Site: Wetlands. For your level, open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26) and come back at 26.
-  tip Rather stay inside? Repeat Blackfathom Deeps: about 8 runs from 24.1 to 26 (an estimate).
+  tip Open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26). Come back here at level 26.
+  tip Goal: Excavation Site: Wetlands at level 28, 10% XP.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 8 runs from level 24, 10% XP to level 26 (an estimate).
   goto 34.4,48 "Astranaar" r 80 live optional
   level 26
 
-step Quest in Redridge Mountains to level 27.5
+step Quest in Redridge Mountains to level 27, 50% XP
   zone map 1433    # Redridge Mountains
   when level<27.5
-  tip Next up at level 28.1: Excavation Site: Wetlands. For your level, open Polestar's guide "Duskwood & Redridge Mountains" (25-28) and come back at 27.5.
-  tip Rather stay inside? Repeat Blackfathom Deeps: about 8 runs from 26 to 27.5 (an estimate).
+  tip Open Polestar's guide "Duskwood & Redridge Mountains" (25-28). Come back here at level 27, 50% XP.
+  tip Goal: Excavation Site: Wetlands at level 28, 10% XP.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 8 runs from level 26 to level 27, 50% XP (an estimate).
   goto 25.5,59.4 "Lakeshire" r 80 live optional
   level 27.5
 
-step Quest in Duskwood to level 28.1
+step Quest in Duskwood to level 28, 10% XP
   zone map 1431    # Duskwood
   when level<28.1
-  tip Next up at level 28.1: Excavation Site: Wetlands. For your level, open Polestar's guide "Duskwood" (27-29) and come back at 28.1.
-  tip Rather stay inside? Repeat Blackfathom Deeps: about 4 runs from 27.5 to 28.1 (an estimate).
+  tip Open Polestar's guide "Duskwood" (27-29). Come back here at level 28, 10% XP.
+  tip Goal: Excavation Site: Wetlands at level 28, 10% XP.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 4 runs from level 27, 50% XP to level 28, 10% XP (an estimate).
   goto 77.5,44.3 "Darkshire" r 80 live optional
   level 28.1
 

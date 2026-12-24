@@ -55,11 +55,12 @@ step Falfindel Waywarder
   turnin 1100 "Lonebrow's Journal" npc 4048 @89.5,46.1 map 1444 live
   accept 1101 "The Crone of the Kraul" npc 4048 @89.5,46.1 map 1444 live
 
-step Quest in Wetlands to level 31.1
+step Quest in Wetlands to level 31, 10% XP
   zone map 1437    # Wetlands
   when level<31.1
-  tip Next up at level 31.1: Razorfen Kraul. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.1.
-  tip Rather stay inside? Repeat Excavation Site: Wetlands: about 12 runs from 29 to 31.1 (an estimate).
+  tip Open Polestar's guide "Wetlands & Ashenvale" (29-31). Come back here at level 31, 10% XP.
+  tip Goal: Razorfen Kraul at level 31, 10% XP.
+  tip Rather stay inside? Repeat Excavation Site: Wetlands: about 12 runs from level 29 to level 31, 10% XP (an estimate).
   goto 9.5,59.7 "Menethil Harbor" r 80 live optional
   level 31.1
 
@@ -127,11 +128,12 @@ step Ozzie Togglevolt
   turnin 2926 "Gnogaine" npc 1268 @45.9,49.3 map 1426 live
   accept 2962 "The Only Cure is More Green Glow" npc 1268 @45.9,49.3 map 1426 live
 
-step Quest in Wetlands to level 31.4
+step Quest in Wetlands to level 31, 40% XP
   zone map 1437    # Wetlands
   when level<31.4
-  tip Next up at level 31.4: Gnomeregan. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.4.
-  tip Rather stay inside? Repeat Razorfen Kraul: about 14 runs from 29 to 31.4 (an estimate).
+  tip Open Polestar's guide "Wetlands & Ashenvale" (29-31). Come back here at level 31, 40% XP.
+  tip Goal: Gnomeregan at level 31, 40% XP.
+  tip Rather stay inside? Repeat Razorfen Kraul: about 14 runs from level 29 to level 31, 40% XP (an estimate).
   goto 9.5,59.7 "Menethil Harbor" r 80 live optional
   level 31.4
 
@@ -198,11 +200,12 @@ step Image of Archmage Modera
   accept 92457 "Starving Arcane" npc 269127 @68.6,45.2 map 1421 live
   accept 92458 "Heart of Disruption" npc 269127 @68.6,45.2 map 1421 live
 
-step Quest in Wetlands to level 31.7
+step Quest in Wetlands to level 31, 70% XP
   zone map 1437    # Wetlands
   when level<31.7
-  tip Next up at level 31.7: City of Dalaran. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.7.
-  tip Rather stay inside? Repeat Gnomeregan: about 14 runs from 29 to 31.7 (an estimate).
+  tip Open Polestar's guide "Wetlands & Ashenvale" (29-31). Come back here at level 31, 70% XP.
+  tip Goal: City of Dalaran at level 31, 70% XP.
+  tip Rather stay inside? Repeat Gnomeregan: about 14 runs from level 29 to level 31, 70% XP (an estimate).
   goto 9.5,59.7 "Menethil Harbor" r 80 live optional
   level 31.7
 
@@ -231,12 +234,13 @@ step High Sorcerer Andromath
   zone map 1453    # Stormwind City
   turnin 92489 "Power Overwhelming" npc 5694 @48.8,87.6 map 1453 live
 
-step Quest in Wetlands to level 31.5
+step Quest in Wetlands to level 31, 50% XP
   zone map 1437    # Wetlands
   when level<31.5
   tip Brother Anton's chain into the Monastery opens at 34.
-  tip Next up at level 34: more quests for Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.5.
-  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from 30 to 31.5 (an estimate).
+  tip Open Polestar's guide "Wetlands & Ashenvale" (29-31). Come back here at level 31, 50% XP.
+  tip Goal: more quests for Scarlet Monastery at level 34.
+  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from level 30 to level 31, 50% XP (an estimate).
   goto 9.5,59.7 "Menethil Harbor" r 80 live optional
   level 31.5
 
@@ -244,8 +248,9 @@ step Quest in Hillsbrad Foothills to level 33
   zone map 1424    # Hillsbrad Foothills
   when level<33
   tip Brother Anton's chain into the Monastery opens at 34.
-  tip Next up at level 34: more quests for Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Hillsbrad Foothills" (32-33) and come back at 33.
-  tip Rather stay inside? Repeat City of Dalaran: about 9 runs from 31.5 to 33 (an estimate).
+  tip Open Polestar's guide "Wetlands & Hillsbrad Foothills" (32-33). Come back here at level 33.
+  tip Goal: more quests for Scarlet Monastery at level 34.
+  tip Rather stay inside? Repeat City of Dalaran: about 9 runs from level 31, 50% XP to level 33 (an estimate).
   goto 49.3,52.3 "Southshore" r 80 live optional
   level 33
 
@@ -253,8 +258,9 @@ step Quest in Stranglethorn Vale to level 34
   zone map 1434    # Stranglethorn Vale
   when level<34
   tip Brother Anton's chain into the Monastery opens at 34.
-  tip Next up at level 34: more quests for Scarlet Monastery. For your level, open Polestar's guide "Stranglethorn Vale" (32-34) and come back at 34.
-  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from 33 to 34 (an estimate).
+  tip Open Polestar's guide "Stranglethorn Vale" (32-34). Come back here at level 34.
+  tip Goal: more quests for Scarlet Monastery at level 34.
+  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from level 33 to level 34 (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 34
 
@@ -286,35 +292,39 @@ step Magus Olvek
   zone map 1416    # Alterac Mountains
   accept 96800 "Past Due" npc 264265 @9.6,62.8 map 1416 live
 
-step Quest in Wetlands to level 31.5
+step Quest in Wetlands to level 31, 50% XP
   zone map 1437    # Wetlands
   when level<31.5
-  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.5.
-  tip Rather stay inside? Repeat City of Dalaran: about 2 runs from 31.3 to 31.5 (an estimate).
+  tip Open Polestar's guide "Wetlands & Ashenvale" (29-31). Come back here at level 31, 50% XP.
+  tip Goal: Scarlet Monastery at level 35, 30% XP.
+  tip Rather stay inside? Repeat City of Dalaran: about 2 runs from level 31, 30% XP to level 31, 50% XP (an estimate).
   goto 9.5,59.7 "Menethil Harbor" r 80 live optional
   level 31.5
 
 step Quest in Hillsbrad Foothills to level 33
   zone map 1424    # Hillsbrad Foothills
   when level<33
-  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Hillsbrad Foothills" (32-33) and come back at 33.
-  tip Rather stay inside? Repeat City of Dalaran: about 9 runs from 31.5 to 33 (an estimate).
+  tip Open Polestar's guide "Wetlands & Hillsbrad Foothills" (32-33). Come back here at level 33.
+  tip Goal: Scarlet Monastery at level 35, 30% XP.
+  tip Rather stay inside? Repeat City of Dalaran: about 9 runs from level 31, 50% XP to level 33 (an estimate).
   goto 49.3,52.3 "Southshore" r 80 live optional
   level 33
 
 step Quest in Stranglethorn Vale to level 34
   zone map 1434    # Stranglethorn Vale
   when level<34
-  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Stranglethorn Vale" (32-34) and come back at 34.
-  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from 33 to 34 (an estimate).
+  tip Open Polestar's guide "Stranglethorn Vale" (32-34). Come back here at level 34.
+  tip Goal: Scarlet Monastery at level 35, 30% XP.
+  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from level 33 to level 34 (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 34
 
-step Quest in Dustwallow Marsh to level 35.3
+step Quest in Dustwallow Marsh to level 35, 30% XP
   zone map 1445    # Dustwallow Marsh
   when level<35.3
-  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Wetlands, Dustwallow Marsh & Thousand Needles" (34-35) and come back at 35.3.
-  tip Rather stay inside? Repeat City of Dalaran: about 12 runs from 34 to 35.3 (an estimate).
+  tip Open Polestar's guide "Wetlands, Dustwallow Marsh & Thousand Needles" (34-35). Come back here at level 35, 30% XP.
+  tip Goal: Scarlet Monastery at level 35, 30% XP.
+  tip Rather stay inside? Repeat City of Dalaran: about 12 runs from level 34 to level 35, 30% XP (an estimate).
   goto 67.5,51.3 "Theramore" r 80 live optional
   level 35.3
 
@@ -357,40 +367,45 @@ step Krazek
 step Quest in Stranglethorn Vale to level 34
   zone map 1434    # Stranglethorn Vale
   when level<34
-  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Stranglethorn Vale" (32-34) and come back at 34.
-  tip Rather stay inside? Repeat Scarlet Monastery: about 2 runs from 33.7 to 34 (an estimate).
+  tip Open Polestar's guide "Stranglethorn Vale" (32-34). Come back here at level 34.
+  tip Goal: The Drowned City at level 37, 70% XP.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 2 runs from level 33, 70% XP to level 34 (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 34
 
 step Quest in Dustwallow Marsh to level 35
   zone map 1445    # Dustwallow Marsh
   when level<35
-  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Wetlands, Dustwallow Marsh & Thousand Needles" (34-35) and come back at 35.
-  tip Rather stay inside? Repeat Scarlet Monastery: about 6 runs from 34 to 35 (an estimate).
+  tip Open Polestar's guide "Wetlands, Dustwallow Marsh & Thousand Needles" (34-35). Come back here at level 35.
+  tip Goal: The Drowned City at level 37, 70% XP.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 6 runs from level 34 to level 35 (an estimate).
   goto 67.5,51.3 "Theramore" r 80 live optional
   level 35
 
-step Quest in Desolace to level 36.5
+step Quest in Desolace to level 36, 50% XP
   zone map 1443    # Desolace
   when level<36.5
-  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Desolace" (35-36) and come back at 36.5.
-  tip Rather stay inside? Repeat Scarlet Monastery: about 10 runs from 35 to 36.5 (an estimate).
+  tip Open Polestar's guide "Desolace" (35-36). Come back here at level 36, 50% XP.
+  tip Goal: The Drowned City at level 37, 70% XP.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 10 runs from level 35 to level 36, 50% XP (an estimate).
   goto 64.7,10.5 "Nijel's Point" r 80 live optional
   level 36.5
 
-step Quest in Stranglethorn Vale to level 37.2
+step Quest in Stranglethorn Vale to level 37, 20% XP
   zone map 1434    # Stranglethorn Vale
   when level<37.2
-  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Stranglethorn Vale" (36-37) and come back at 37.2.
-  tip Rather stay inside? Repeat Scarlet Monastery: about 5 runs from 36.5 to 37.2 (an estimate).
+  tip Open Polestar's guide "Stranglethorn Vale" (36-37). Come back here at level 37, 20% XP.
+  tip Goal: The Drowned City at level 37, 70% XP.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 5 runs from level 36, 50% XP to level 37, 20% XP (an estimate).
   goto 27.5,77.8 "Booty Bay" r 80 live optional
   level 37.2
 
-step Quest in Arathi Highlands to level 37.7
+step Quest in Arathi Highlands to level 37, 70% XP
   zone map 1417    # Arathi Highlands
   when level<37.7
-  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39) and come back at 37.7.
-  tip Rather stay inside? Repeat Scarlet Monastery: about 4 runs from 37.2 to 37.7 (an estimate).
+  tip Open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39). Come back here at level 37, 70% XP.
+  tip Goal: The Drowned City at level 37, 70% XP.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 4 runs from level 37, 20% XP to level 37, 70% XP (an estimate).
   goto 45.7,46.1 "Refuge Pointe" r 80 live optional
   level 37.7
 
