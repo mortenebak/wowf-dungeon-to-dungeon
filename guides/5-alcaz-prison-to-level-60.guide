@@ -78,7 +78,7 @@ step Alcaz Prison
 
 step Inside Alcaz Prison
   zone map 1445    # Dustwallow Marsh
-  turnin 95262 "The Secret Prison" object 630604 @75.4,13.9 map 1445 live group 5 optional
+  turnin 95262 "The Secret Prison" @75.4,13.9 map 1445 live group 5 optional -- Hand it in at the Perfumed Note inside
   complete 96381 "A Bit of Wet Work" @75.4,13.9 map 1445 live group 5
   complete 96772 "The Dragon's Journal" @75.4,13.9 map 1445 live group 5
   accept 96335 "The Man in the Iron Chains" npc 264770 @75.4,13.9 map 1445 live optional
