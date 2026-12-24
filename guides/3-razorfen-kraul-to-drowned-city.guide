@@ -1,0 +1,415 @@
+# Dungeon to Dungeon, part 3 of 5.
+guide dungeon-to-dungeon/3-razorfen-kraul-to-drowned-city
+title 3. Razorfen Kraul to Drowned City
+faction Alliance
+levels 29-39
+zone map 1413
+coords live
+keywords dungeon, dungeons, tank, warrior, druid, group, instance
+why Five dungeons, from the thorns of the Barrens to the coast of Stranglethorn.
+next dungeon-to-dungeon/4-razorfen-downs-to-maraudon
+
+step Kelv Sternhammer
+  zone map 1455    # Ironforge
+  only Warrior
+  accept 1698 "Yorus Barleybrew" npc 5113 @69.93,90.94 map 1455 live
+
+step Librarian Mae Paledust
+  zone map 1455    # Ironforge
+  accept 1050 "Mythology of the Titans" npc 3979 @74.8,12.3 map 1455 live
+
+step Yorus Barleybrew
+  zone map 1433    # Redridge Mountains
+  only Warrior
+  turnin 1698 "Yorus Barleybrew" npc 6166 @21.5,44.7 map 1433 live
+  accept 1699 "The Rethban Gauntlet" npc 6166 @21.5,44.7 map 1433 live
+
+step The Rethban Gauntlet
+  zone map 1433    # Redridge Mountains
+  only Warrior
+  complete 1699 "The Rethban Gauntlet" @14.2,25.3 map 1433 live
+
+step Yorus Barleybrew
+  zone map 1433    # Redridge Mountains
+  only Warrior
+  turnin 1699 "The Rethban Gauntlet" npc 6166 @21.5,44.7 map 1433 live
+  accept 1702 "The Shieldsmith" npc 6166 @21.5,44.7 map 1433 live
+
+step Furen Longbeard
+  zone map 1453    # Stormwind City
+  only Warrior
+  turnin 1702 "The Shieldsmith" npc 5413 @64.5,37.4 map 1453 live
+  accept 1701 "Fire Hardened Mail" npc 5413 @64.5,37.4 map 1453 live
+
+step Mebok Mizzyrix
+  zone map 1413    # The Barrens
+  accept 1221 "Blueleaf Tubers" npc 3446 @62.3,37.7 map 1413 live
+
+step Lonebrow's Journal
+  zone map 1441    # Thousand Needles
+  tip Lies near the wyverns of Highperch: go with a friend.
+  accept 1100 "Lonebrow's Journal" item 5791 @31.3,28.1 map 1441 live
+
+step Falfindel Waywarder
+  zone map 1444    # Feralas
+  turnin 1100 "Lonebrow's Journal" npc 4048 @89.5,46.1 map 1444 live
+  accept 1101 "The Crone of the Kraul" npc 4048 @89.5,46.1 map 1444 live
+
+step Quest in Wetlands to level 31.1
+  zone map 1437    # Wetlands
+  when level<31.1
+  tip Next up at level 31.1: Razorfen Kraul. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.1.
+  tip Rather stay inside? Repeat Excavation Site: Wetlands: about 12 runs from 29 to 31.1 (an estimate).
+  goto 9.5,59.7 "Menethil Harbor" r 80 live optional
+  level 31.1
+
+step Razorfen Kraul
+  zone map 1413    # The Barrens
+  tip Two escorts start inside. Clear ahead before you accept Willix the Importer.
+  enter "Razorfen Kraul" @42.5,90 map 1413 live
+
+step Inside Razorfen Kraul
+  zone map 1413    # The Barrens
+  complete 1221 "Blueleaf Tubers" @42.5,90 map 1413 live group 5
+  complete 1701 "Fire Hardened Mail" @42.5,90 map 1413 live group 5 only Warrior
+  complete 1101 "The Crone of the Kraul" @42.5,90 map 1413 live group 5
+  accept 1142 "Mortality Wanes" npc 4510 @42.5,90 map 1413 live optional
+  complete 1142 "Mortality Wanes" @42.5,90 map 1413 live group 5 optional
+  accept 1144 "Willix the Importer" npc 4508 @42.5,90 map 1413 live optional
+  complete 1144 "Willix the Importer" @42.5,90 map 1413 live group 5 optional
+  turnin 1144 "Willix the Importer" npc 4508 @42.5,90 map 1413 live optional
+
+step Falfindel Waywarder
+  zone map 1444    # Feralas
+  turnin 1101 "The Crone of the Kraul" npc 4048 @89.5,46.1 map 1444 live
+
+step Mebok Mizzyrix
+  zone map 1413    # The Barrens
+  turnin 1221 "Blueleaf Tubers" npc 3446 @62.3,37.7 map 1413 live
+
+step Treshala Fallowbrook
+  zone map 1457    # Darnassus
+  when onquest 1142
+  turnin 1142 "Mortality Wanes" npc 4521 @69.4,67.4 map 1457 live
+
+step Furen Longbeard
+  zone map 1453    # Stormwind City
+  only Warrior
+  turnin 1701 "Fire Hardened Mail" npc 5413 @64.5,37.4 map 1453 live
+
+step Gnoarn
+  zone map 1455    # Ironforge
+  accept 2927 "The Day After" npc 6569 @69.3,50.7 map 1455 live
+
+step Tinkmaster Overspark
+  zone map 1455    # Ironforge
+  accept 2922 "Save Techbot's Brain!" npc 7944 @69.18,50.34 map 1455 live
+
+step Master Mechanic Castpipe
+  zone map 1455    # Ironforge
+  accept 2930 "Data Rescue" npc 7950 @69.9,48.2 map 1455 live
+
+step Klockmort Spannerspan
+  zone map 1455    # Ironforge
+  accept 2924 "Essential Artificials" npc 6169 @68.1,46.3 map 1455 live
+
+step Ozzie Togglevolt
+  zone map 1426    # Dun Morogh
+  turnin 2927 "The Day After" npc 1268 @45.9,49.3 map 1426 live
+  accept 2926 "Gnogaine" npc 1268 @45.9,49.3 map 1426 live
+
+step Gnogaine
+  zone map 1426    # Dun Morogh
+  complete 2926 "Gnogaine" @22,38.7 map 1426 live
+
+step Ozzie Togglevolt
+  zone map 1426    # Dun Morogh
+  turnin 2926 "Gnogaine" npc 1268 @45.9,49.3 map 1426 live
+  accept 2962 "The Only Cure is More Green Glow" npc 1268 @45.9,49.3 map 1426 live
+
+step Quest in Wetlands to level 31.4
+  zone map 1437    # Wetlands
+  when level<31.4
+  tip Next up at level 31.4: Gnomeregan. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.4.
+  tip Rather stay inside? Repeat Razorfen Kraul: about 14 runs from 29 to 31.4 (an estimate).
+  goto 9.5,59.7 "Menethil Harbor" r 80 live optional
+  level 31.4
+
+step Gnomeregan
+  zone map 1426    # Dun Morogh
+  tip The most quests of any dungeon before 40. Loot the Grime-Encrusted Ring.
+  enter "Gnomeregan" @22,38.7 map 1426 live
+
+step Inside Gnomeregan
+  zone map 1426    # Dun Morogh
+  complete 2922 "Save Techbot's Brain!" @22,38.7 map 1426 live group 5
+  complete 2924 "Essential Artificials" @22,38.7 map 1426 live group 5
+  complete 2928 "Gyrodrillmatic Excavationators" @22,38.7 map 1426 live group 5
+  complete 2930 "Data Rescue" @22,38.7 map 1426 live group 5
+  complete 2929 "The Grand Betrayal" @22,38.7 map 1426 live group 5
+  complete 2962 "The Only Cure is More Green Glow" @22,38.7 map 1426 live group 5
+  accept 2904 "A Fine Mess" npc 7850 @22,38.7 map 1426 live optional
+  complete 2904 "A Fine Mess" @22,38.7 map 1426 live group 5 optional
+  accept 2945 "Grime-Encrusted Ring" item 9326 @22,38.7 map 1426 live optional
+  turnin 2945 "Grime-Encrusted Ring" object 142487 @22,38.7 map 1426 live optional
+  accept 2947 "Return of the Ring" object 142487 @22,38.7 map 1426 live optional
+
+step Shoni the Shilent
+  zone map 1453    # Stormwind City
+  turnin 2928 "Gyrodrillmatic Excavationators" npc 6579 @62.5,34.1 map 1453 live
+
+step Scooty
+  zone map 1434    # Stranglethorn Vale
+  when onquest 2904
+  turnin 2904 "A Fine Mess" npc 7853 @27.5,77.4 map 1434 live
+
+step Ozzie Togglevolt
+  zone map 1426    # Dun Morogh
+  turnin 2962 "The Only Cure is More Green Glow" npc 1268 @45.9,49.3 map 1426 live
+
+step Tinkmaster Overspark
+  zone map 1455    # Ironforge
+  turnin 2922 "Save Techbot's Brain!" npc 7944 @69.18,50.34 map 1455 live
+
+step High Tinker Mekkatorque
+  zone map 1455    # Ironforge
+  turnin 2929 "The Grand Betrayal" npc 7937 @69,49.1 map 1455 live
+
+step Master Mechanic Castpipe
+  zone map 1455    # Ironforge
+  turnin 2930 "Data Rescue" npc 7950 @69.9,48.2 map 1455 live
+
+step Klockmort Spannerspan
+  zone map 1455    # Ironforge
+  turnin 2924 "Essential Artificials" npc 6169 @68.1,46.3 map 1455 live
+
+step Talvash del Kissel
+  zone map 1455    # Ironforge
+  when onquest 2947
+  turnin 2947 "Return of the Ring" npc 6826 @36.1,3.8 map 1455 live
+
+step Emissary Jacques
+  zone map 1424    # Hillsbrad Foothills
+  accept 92432 "An Alarming Request" npc 247264 @48.3,60 map 1424 live
+
+step Image of Archmage Modera
+  zone map 1421    # Silverpine Forest
+  turnin 92432 "An Alarming Request" npc 269127 @68.6,45.2 map 1421 live
+  accept 92457 "Starving Arcane" npc 269127 @68.6,45.2 map 1421 live
+  accept 92458 "Heart of Disruption" npc 269127 @68.6,45.2 map 1421 live
+
+step Quest in Wetlands to level 31.7
+  zone map 1437    # Wetlands
+  when level<31.7
+  tip Next up at level 31.7: City of Dalaran. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.7.
+  tip Rather stay inside? Repeat Gnomeregan: about 14 runs from 29 to 31.7 (an estimate).
+  goto 9.5,59.7 "Menethil Harbor" r 80 live optional
+  level 31.7
+
+step City of Dalaran
+  zone map 1416    # Alterac Mountains
+  tip The Image of Archmage Modera outside hands you the sewer key with Heart of Disruption.
+  enter "City of Dalaran" @14.7,63 map 1416 live
+
+step Inside City of Dalaran
+  zone map 1416    # Alterac Mountains
+  complete 92456 "A Green Sample" @14.7,63 map 1416 live group 5
+  complete 92489 "Power Overwhelming" @14.7,63 map 1416 live group 5
+  complete 92457 "Starving Arcane" @14.7,63 map 1416 live group 5
+  complete 92458 "Heart of Disruption" @14.7,63 map 1416 live group 5
+
+step Image of Archmage Modera
+  zone map 1421    # Silverpine Forest
+  turnin 92457 "Starving Arcane" npc 269127 @68.6,45.2 map 1421 live
+  turnin 92458 "Heart of Disruption" npc 269127 @68.6,45.2 map 1421 live
+
+step Shylamiir
+  zone map 1453    # Stormwind City
+  turnin 92456 "A Green Sample" npc 5502 @31.2,62.76 map 1453 live
+
+step High Sorcerer Andromath
+  zone map 1453    # Stormwind City
+  turnin 92489 "Power Overwhelming" npc 5694 @48.8,87.6 map 1453 live
+
+step Quest in Wetlands to level 31.5
+  zone map 1437    # Wetlands
+  when level<31.5
+  tip Brother Anton's chain into the Monastery opens at 34.
+  tip Next up at level 34: more quests for Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.5.
+  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from 30 to 31.5 (an estimate).
+  goto 9.5,59.7 "Menethil Harbor" r 80 live optional
+  level 31.5
+
+step Quest in Hillsbrad Foothills to level 33
+  zone map 1424    # Hillsbrad Foothills
+  when level<33
+  tip Brother Anton's chain into the Monastery opens at 34.
+  tip Next up at level 34: more quests for Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Hillsbrad Foothills" (32-33) and come back at 33.
+  tip Rather stay inside? Repeat City of Dalaran: about 9 runs from 31.5 to 33 (an estimate).
+  goto 49.3,52.3 "Southshore" r 80 live optional
+  level 33
+
+step Quest in Stranglethorn Vale to level 34
+  zone map 1434    # Stranglethorn Vale
+  when level<34
+  tip Brother Anton's chain into the Monastery opens at 34.
+  tip Next up at level 34: more quests for Scarlet Monastery. For your level, open Polestar's guide "Stranglethorn Vale" (32-34) and come back at 34.
+  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from 33 to 34 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 34
+
+step Brother Crowley
+  zone map 1453    # Stormwind City
+  accept 6141 "Brother Anton" npc 12336 @52.5,43.4 map 1453 live
+
+step Brother Anton
+  zone map 1442    # Stonetalon Mountains
+  turnin 6141 "Brother Anton" npc 1182 @41,83 map 1442 live
+  accept 261 "Down the Scarlet Path" npc 1182 @41,83 map 1442 live
+
+step Down the Scarlet Path
+  zone map 2652    # Shen'dralas
+  tip Long kill quest, but it opens a 15,300 XP quest in the Monastery.
+  kill 11561 "Undead Ravager" x30 quest 261.1 @32.9,25.3 map 2652 live
+
+step Brother Anton
+  zone map 1442    # Stonetalon Mountains
+  turnin 261 "Down the Scarlet Path" npc 1182 @41,83 map 1442 live
+  accept 1052 "Down the Scarlet Path" npc 1182 @41,83 map 1442 live
+
+step Raleigh the Devout
+  zone map 1424    # Hillsbrad Foothills
+  turnin 1052 "Down the Scarlet Path" npc 3980 @51.4,58.5 map 1424 live
+  accept 1053 "In the Name of the Light" npc 3980 @51.4,58.5 map 1424 live
+
+step Magus Olvek
+  zone map 1416    # Alterac Mountains
+  accept 96800 "Past Due" npc 264265 @9.6,62.8 map 1416 live
+
+step Quest in Wetlands to level 31.5
+  zone map 1437    # Wetlands
+  when level<31.5
+  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Ashenvale" (29-31) and come back at 31.5.
+  tip Rather stay inside? Repeat City of Dalaran: about 2 runs from 31.3 to 31.5 (an estimate).
+  goto 9.5,59.7 "Menethil Harbor" r 80 live optional
+  level 31.5
+
+step Quest in Hillsbrad Foothills to level 33
+  zone map 1424    # Hillsbrad Foothills
+  when level<33
+  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Wetlands & Hillsbrad Foothills" (32-33) and come back at 33.
+  tip Rather stay inside? Repeat City of Dalaran: about 9 runs from 31.5 to 33 (an estimate).
+  goto 49.3,52.3 "Southshore" r 80 live optional
+  level 33
+
+step Quest in Stranglethorn Vale to level 34
+  zone map 1434    # Stranglethorn Vale
+  when level<34
+  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Stranglethorn Vale" (32-34) and come back at 34.
+  tip Rather stay inside? Repeat City of Dalaran: about 8 runs from 33 to 34 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 34
+
+step Quest in Dustwallow Marsh to level 35.3
+  zone map 1445    # Dustwallow Marsh
+  when level<35.3
+  tip Next up at level 35.3: Scarlet Monastery. For your level, open Polestar's guide "Wetlands, Dustwallow Marsh & Thousand Needles" (34-35) and come back at 35.3.
+  tip Rather stay inside? Repeat City of Dalaran: about 12 runs from 34 to 35.3 (an estimate).
+  goto 67.5,51.3 "Theramore" r 80 live optional
+  level 35.3
+
+step Scarlet Monastery
+  zone map 1420    # Tirisfal Glades
+  tip Four doors in Horde land. In the Name of the Light needs Library, Armory and Cathedral.
+  enter "Scarlet Monastery" @85.2,31.3 map 1420 live
+
+step Inside Scarlet Monastery
+  zone map 1420    # Tirisfal Glades
+  complete 1050 "Mythology of the Titans" @85.2,31.3 map 1420 live group 5
+  complete 96800 "Past Due" @85.2,31.3 map 1420 live group 5
+  complete 1053 "In the Name of the Light" @85.2,31.3 map 1420 live group 5
+
+step Magus Olvek
+  zone map 1416    # Alterac Mountains
+  turnin 96800 "Past Due" npc 264265 @9.6,62.8 map 1416 live
+
+step Archmage Timear
+  zone map 1416    # Alterac Mountains
+  accept 97130 "Ancient Gurubashi Secrets" npc 31439 @15.5,74 map 1416 live
+
+step Raleigh the Devout
+  zone map 1424    # Hillsbrad Foothills
+  turnin 1053 "In the Name of the Light" npc 3980 @51.4,58.5 map 1424 live
+
+step Krom Stoutarm
+  zone map 1455    # Ironforge
+  accept 1360 "Reclaimed Treasures" npc 6294 @74.4,9.7 map 1455 live
+
+step Librarian Mae Paledust
+  zone map 1455    # Ironforge
+  turnin 1050 "Mythology of the Titans" npc 3979 @74.8,12.3 map 1455 live
+
+step Krazek
+  zone map 1434    # Stranglethorn Vale
+  accept 95789 "Shady Saltseers" npc 773 @26.9,77.2 map 1434 live
+  accept 95791 "The Saltseer Captain" npc 773 @26.9,77.2 map 1434 live
+
+step Quest in Stranglethorn Vale to level 34
+  zone map 1434    # Stranglethorn Vale
+  when level<34
+  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Stranglethorn Vale" (32-34) and come back at 34.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 2 runs from 33.7 to 34 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 34
+
+step Quest in Dustwallow Marsh to level 35
+  zone map 1445    # Dustwallow Marsh
+  when level<35
+  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Wetlands, Dustwallow Marsh & Thousand Needles" (34-35) and come back at 35.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 6 runs from 34 to 35 (an estimate).
+  goto 67.5,51.3 "Theramore" r 80 live optional
+  level 35
+
+step Quest in Desolace to level 36.5
+  zone map 1443    # Desolace
+  when level<36.5
+  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Desolace" (35-36) and come back at 36.5.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 10 runs from 35 to 36.5 (an estimate).
+  goto 64.7,10.5 "Nijel's Point" r 80 live optional
+  level 36.5
+
+step Quest in Stranglethorn Vale to level 37.2
+  zone map 1434    # Stranglethorn Vale
+  when level<37.2
+  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Stranglethorn Vale" (36-37) and come back at 37.2.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 5 runs from 36.5 to 37.2 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 37.2
+
+step Quest in Arathi Highlands to level 37.7
+  zone map 1417    # Arathi Highlands
+  when level<37.7
+  tip Next up at level 37.7: The Drowned City. For your level, open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39) and come back at 37.7.
+  tip Rather stay inside? Repeat Scarlet Monastery: about 4 runs from 37.2 to 37.7 (an estimate).
+  goto 45.7,46.1 "Refuge Pointe" r 80 live optional
+  level 37.7
+
+step The Drowned City
+  zone map 1434    # Stranglethorn Vale
+  tip The door is off the coast of northern Stranglethorn.
+  enter "The Drowned City" @21.6,27.7 map 1434 live
+
+step Inside The Drowned City
+  zone map 1434    # Stranglethorn Vale
+  complete 95789 "Shady Saltseers" @21.6,27.7 map 1434 live group 5
+  complete 95791 "The Saltseer Captain" @21.6,27.7 map 1434 live group 5
+  complete 97130 "Ancient Gurubashi Secrets" @21.6,27.7 map 1434 live group 5
+
+step Krazek
+  zone map 1434    # Stranglethorn Vale
+  turnin 95789 "Shady Saltseers" npc 773 @26.9,77.2 map 1434 live
+  turnin 95791 "The Saltseer Captain" npc 773 @26.9,77.2 map 1434 live
+
+step Archmage Timear
+  zone map 1416    # Alterac Mountains
+  turnin 97130 "Ancient Gurubashi Secrets" npc 31439 @15.5,74 map 1416 live

@@ -1,0 +1,875 @@
+# Dungeon to Dungeon, part 5 of 5.
+guide dungeon-to-dungeon/5-alcaz-prison-to-level-60
+title 5. Alcaz Prison to 60
+faction Alliance
+levels 49-60
+zone map 1445
+coords live
+keywords dungeon, dungeons, tank, warrior, druid, group, instance
+why Nine dungeons and the long chains that lead into them.
+
+step Master Mathias Shaw
+  zone map 1453    # Stormwind City
+  accept 95194 "Our Man in Theramore" npc 332 @78.3,70.9 map 1453 live
+
+step Archmage Lan'dalock
+  zone map 1416    # Alterac Mountains
+  accept 96772 "The Dragon's Journal" npc 20735 @15.3,73.9 map 1416 live
+
+step Our Man in Theramore
+  zone map 1445    # Dustwallow Marsh
+  talk 260146 "Find Shaw's Agent in Theramore" quest 95194.1 @66.2,45.1 map 1445 live
+
+step Sully McCleary
+  zone map 1445    # Dustwallow Marsh
+  turnin 95194 "Our Man in Theramore" npc 260146 @66.2,45.1 map 1445 live
+  accept 95196 "Watch Yer Back" npc 260146 @66.2,45.1 map 1445 live
+
+step Watch Yer Back
+  zone map 1445    # Dustwallow Marsh
+  talk 260271 "Speak with Sully" quest 95196.1 @63.5,42.4 map 1445 live
+
+step Sully McCleary
+  zone map 1445    # Dustwallow Marsh
+  turnin 95196 "Watch Yer Back" npc 260271 @63.4,42.3 map 1445 live
+  accept 95198 "The Return of the King?" npc 260271 @63.4,42.3 map 1445 live
+
+step The Return of the King?
+  zone map 1445    # Dustwallow Marsh
+  complete 95198 "The Return of the King?" @66.3,49 map 1445 era
+
+step Sully McCleary
+  zone map 1445    # Dustwallow Marsh
+  turnin 95198 "The Return of the King?" npc 260271 @63.4,42.3 map 1445 live
+  accept 95262 "The Secret Prison" npc 260271 @63.4,42.3 map 1445 live optional
+  accept 96381 "A Bit of Wet Work" npc 260271 @63.4,42.3 map 1445 live
+
+step Quest in Searing Gorge to level 49.6
+  zone map 1427    # Searing Gorge
+  when level<49.6
+  tip Next up at level 50.9: Alcaz Prison. For your level, open Polestar's guide "Searing Gorge" (49-50) and come back at 49.6.
+  tip Rather stay inside? Repeat Maraudon: about 8 runs from 49 to 49.6 (an estimate).
+  goto 37.9,30.9 "Thorium Point" r 80 live optional
+  level 49.6
+
+step Quest in Un'Goro Crater to level 50.3
+  zone map 1449    # Un'Goro Crater
+  when level<50.3
+  tip Next up at level 50.9: Alcaz Prison. For your level, open Polestar's guide "Tanaris & Un'Goro Crater" (50) and come back at 50.3.
+  tip Rather stay inside? Repeat Maraudon: about 9 runs from 49.6 to 50.3 (an estimate).
+  goto 45.2,5.8 "Marshal's Refuge" r 80 live optional
+  level 50.3
+
+step Quest in Felwood to level 50.9
+  zone map 1448    # Felwood
+  when level<50.9
+  tip Next up at level 50.9: Alcaz Prison. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 50.9.
+  tip Rather stay inside? Repeat Maraudon: about 9 runs from 50.3 to 50.9 (an estimate).
+  goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
+  level 50.9
+
+step Alcaz Prison
+  zone map 1445    # Dustwallow Marsh
+  tip Mason Connery inside gives two quests. His treasure is buried back in Westfall.
+  enter "Alcaz Prison" @75.4,13.9 map 1445 live
+
+step Inside Alcaz Prison
+  zone map 1445    # Dustwallow Marsh
+  complete 95262 "The Secret Prison" @75.4,13.9 map 1445 live group 5 optional
+  complete 96381 "A Bit of Wet Work" @75.4,13.9 map 1445 live group 5
+  complete 96772 "The Dragon's Journal" @75.4,13.9 map 1445 live group 5
+  accept 96335 "The Man in the Iron Chains" npc 264770 @75.4,13.9 map 1445 live optional
+  complete 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live group 5 optional
+  turnin 96335 "The Man in the Iron Chains" npc 264770 @75.4,13.9 map 1445 live optional
+  accept 96337 "More Valuable Than Gold" npc 264770 @75.4,13.9 map 1445 live optional
+  complete 96337 "More Valuable Than Gold" @75.4,13.9 map 1445 live group 5 optional
+
+step Angelas Moonbreeze
+  zone map 1444    # Feralas
+  accept 3445 "The Sunken Temple" npc 7900 @31.8,45.6 map 1444 live
+
+step Marvon Rivetseeker
+  zone map 1446    # Tanaris
+  turnin 3445 "The Sunken Temple" npc 7771 @52.7,45.9 map 1446 live
+  accept 3444 "The Stone Circle" npc 7771 @52.7,45.9 map 1446 live
+
+step Yeh'kinya
+  zone map 1446    # Tanaris
+  accept 4787 "The Ancient Egg" npc 8579 @66.9,22.4 map 1446 live
+
+step Sully McCleary
+  zone map 1445    # Dustwallow Marsh
+  turnin 96381 "A Bit of Wet Work" npc 260271 @63.4,42.3 map 1445 live
+
+step The Stone Circle
+  zone map 1413    # The Barrens
+  collect 10556 "Stone Circle" x1 quest 3444.1 @62.5,38.5 map 1413 live
+
+step Marvon Rivetseeker
+  zone map 1446    # Tanaris
+  turnin 3444 "The Stone Circle" npc 7771 @52.7,45.9 map 1446 live
+  accept 3446 "Into the Depths" npc 7771 @52.7,45.9 map 1446 live
+  accept 3447 "Secret of the Circle" npc 7771 @52.7,45.9 map 1446 live
+
+step Brohann Caskbelly
+  zone map 1453    # Stormwind City
+  accept 1448 "In Search of The Temple" npc 5384 @69.5,40.6 map 1453 live
+
+step Wu Shen
+  zone map 1453    # Stormwind City
+  only Warrior
+  accept 8417 "A Troubled Spirit" npc 5479 @80.5,59.9 map 1453 live
+
+step Fallen Hero of the Horde
+  zone map 1435    # Swamp of Sorrows
+  only Warrior
+  turnin 8417 "A Troubled Spirit" npc 7572 @34.3,66 map 1435 live
+  accept 8423 "Warrior Kinship" npc 7572 @34.3,66 map 1435 live
+
+step Warrior Kinship
+  zone map 1419    # Blasted Lands
+  only Warrior
+  kill 5993 "Helboar" x7 quest 8423.1 @45.2,37.3 map 1419 live
+
+step Fallen Hero of the Horde
+  zone map 1435    # Swamp of Sorrows
+  only Warrior
+  turnin 8423 "Warrior Kinship" npc 7572 @34.3,66 map 1435 live
+  accept 8424 "War on the Shadowsworn" npc 7572 @34.3,66 map 1435 live
+
+step War on the Shadowsworn
+  zone map 1419    # Blasted Lands
+  only Warrior
+  kill 6005 "Shadowsworn Thug" x20 quest 8424.3 @65.7,32.4 map 1419 live
+  kill 6004 "Shadowsworn Cultist" x10 quest 8424.2 @65.2,33.4 map 1419 live
+  kill 6006 "Shadowsworn Adept" x20 quest 8424.1 @61.9,35.8 map 1419 live
+
+step Fallen Hero of the Horde
+  zone map 1435    # Swamp of Sorrows
+  only Warrior
+  turnin 8424 "War on the Shadowsworn" npc 7572 @34.3,66 map 1435 live
+  accept 8425 "Voodoo Feathers" npc 7572 @34.3,66 map 1435 live
+
+step In Search of The Temple
+  zone map 1435    # Swamp of Sorrows
+  complete 1448 "In Search of The Temple" @66.1,45.9 map 1435 era
+
+step Brohann Caskbelly
+  zone map 1453    # Stormwind City
+  turnin 1448 "In Search of The Temple" npc 5384 @69.5,40.6 map 1453 live
+  accept 1449 "To The Hinterlands" npc 5384 @69.5,40.6 map 1453 live
+
+step Connery's Trunk
+  zone map 1436    # Westfall
+  when onquest 96337
+  turnin 96337 "More Valuable Than Gold" object 611086 @43.4,67.9 map 1436 live
+
+step The Ancient Egg
+  zone map 1425    # The Hinterlands
+  collect 12402 "Ancient Egg" x1 quest 4787.1 @57.5,86.8 map 1425 live
+
+step Archmage Lan'dalock
+  zone map 1416    # Alterac Mountains
+  turnin 96772 "The Dragon's Journal" npc 20735 @15.3,73.9 map 1416 live
+
+step Falstad Wildhammer
+  zone map 1424    # Hillsbrad Foothills
+  turnin 1449 "To The Hinterlands" npc 5635 @96.8,6.3 map 1424 live
+  accept 1450 "Gryphon Master Talonaxe" npc 5635 @96.8,6.3 map 1424 live
+
+step Gryphon Master Talonaxe
+  zone map 1424    # Hillsbrad Foothills
+  turnin 1450 "Gryphon Master Talonaxe" npc 5636 @94.3,3.5 map 1424 live
+  accept 1451 "Rhapsody Shindigger" npc 5636 @94.3,3.5 map 1424 live
+
+step Rhapsody Shindigger
+  zone map 1425    # The Hinterlands
+  turnin 1451 "Rhapsody Shindigger" npc 5634 @26.8,48.5 map 1425 live
+  accept 1452 "Rhapsody's Kalimdor Kocktail" npc 5634 @26.8,48.5 map 1425 live
+
+step Atal'ai Exile
+  zone map 1425    # The Hinterlands
+  accept 1446 "Jammal'an the Prophet" npc 5598 @33.6,75.2 map 1425 live
+
+step Yeh'kinya
+  zone map 1446    # Tanaris
+  turnin 4787 "The Ancient Egg" npc 8579 @66.9,22.4 map 1446 live
+  accept 3528 "The God Hakkar" npc 8579 @66.9,22.4 map 1446 live
+
+step Rhapsody's Kalimdor Kocktail
+  zone map 1446    # Tanaris
+  collect 6257 "Roc Gizzard" x3 quest 1452.1 @44.5,40.1 map 1446 live
+  collect 6258 "Ironfur Liver" x3 quest 1452.2 @76.5,39.3 map 1444 live
+  collect 6259 "Groddoc Liver" x3 quest 1452.3 @57.8,56.4 map 1444 live
+
+step Rhapsody Shindigger
+  zone map 1425    # The Hinterlands
+  turnin 1452 "Rhapsody's Kalimdor Kocktail" npc 5634 @26.8,48.5 map 1425 live
+  accept 1469 "Rhapsody's Tale" npc 5634 @26.8,48.5 map 1425 live
+
+step Loganaar
+  zone map 1450    # Moonglade
+  only Druid
+  accept 9063 "Torwa Pathfinder" npc 12042 @52.5,40.6 map 1450 live
+
+step Brohann Caskbelly
+  zone map 1453    # Stormwind City
+  turnin 1469 "Rhapsody's Tale" npc 5384 @69.5,40.6 map 1453 live
+  accept 1475 "Into The Temple of Atal'Hakkar" npc 5384 @69.5,40.6 map 1453 live
+
+step Torwa Pathfinder
+  zone map 1446    # Tanaris
+  only Druid
+  turnin 9063 "Torwa Pathfinder" npc 9619 @27.5,42.7 map 1446 live
+  accept 9052 "Bloodpetal Poison" npc 9619 @27.5,42.7 map 1446 live
+
+step Bloodpetal Poison
+  zone map 1449    # Un'Goro Crater
+  only Druid
+  collect 22435 "Gorishi Sting" x8 quest 9052.1 @44.7,82.5 map 1449 live
+  collect 22434 "Bloodcap" x8 quest 9052.2 @51.8,15.4 map 1449 live
+
+step Torwa Pathfinder
+  zone map 1446    # Tanaris
+  only Druid
+  turnin 9052 "Bloodpetal Poison" npc 9619 @27.5,42.7 map 1446 live
+  accept 9051 "Toxic Test" npc 9619 @27.5,42.7 map 1446 live
+
+step Toxic Test
+  zone map 1441    # Thousand Needles
+  only Druid
+  kill 6498 "Devilsaur" x1 quest 9051.1 @4.3,98.8 map 1441 live
+
+step Torwa Pathfinder
+  zone map 1446    # Tanaris
+  only Druid
+  turnin 9051 "Toxic Test" npc 9619 @27.5,42.7 map 1446 live
+  accept 9053 "A Better Ingredient" npc 9619 @27.5,42.7 map 1446 live
+
+step Quest in Searing Gorge to level 49.6
+  zone map 1427    # Searing Gorge
+  when level<49.6
+  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Searing Gorge" (49-50) and come back at 49.6.
+  tip Rather stay inside? Repeat Alcaz Prison: about 6 runs from 49 to 49.6 (an estimate).
+  goto 37.9,30.9 "Thorium Point" r 80 live optional
+  level 49.6
+
+step Quest in Un'Goro Crater to level 50.3
+  zone map 1449    # Un'Goro Crater
+  when level<50.3
+  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Tanaris & Un'Goro Crater" (50) and come back at 50.3.
+  tip Rather stay inside? Repeat Alcaz Prison: about 7 runs from 49.6 to 50.3 (an estimate).
+  goto 45.2,5.8 "Marshal's Refuge" r 80 live optional
+  level 50.3
+
+step Quest in Felwood to level 51
+  zone map 1448    # Felwood
+  when level<51
+  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
+  tip Rather stay inside? Repeat Alcaz Prison: about 7 runs from 50.3 to 51 (an estimate).
+  goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
+  level 51
+
+step Quest in Winterspring to level 52.2
+  zone map 1452    # Winterspring
+  when level<52.2
+  tip Next up at level 52.2: Sunken Temple. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 52.2.
+  tip Rather stay inside? Repeat Alcaz Prison: about 14 runs from 51 to 52.2 (an estimate).
+  goto 62.3,36.6 "Everlook" r 80 live optional
+  level 52.2
+
+step Sunken Temple
+  zone map 1435    # Swamp of Sorrows
+  tip The God Hakkar needs the Ancient Egg, filled inside. Bring a group that knows the balcony order.
+  enter "The Temple of Atal'Hakkar" @69.9,53.5 map 1435 live
+
+step Inside Sunken Temple
+  zone map 1435    # Swamp of Sorrows
+  complete 1475 "Into The Temple of Atal'Hakkar" @69.9,53.5 map 1435 live group 5
+  turnin 3446 "Into the Depths" object 148836 @69.9,53.5 map 1435 live
+  turnin 3447 "Secret of the Circle" object 148838 @69.9,53.5 map 1435 live
+  complete 1446 "Jammal'an the Prophet" @69.9,53.5 map 1435 live group 5
+  complete 3528 "The God Hakkar" @69.9,53.5 map 1435 live group 5
+  complete 8425 "Voodoo Feathers" @69.9,53.5 map 1435 live group 5 only Warrior
+  complete 9053 "A Better Ingredient" @69.9,53.5 map 1435 live group 5 only Druid
+  accept 3373 "The Essence of Eranikus" item 10454 @69.9,53.5 map 1435 live optional
+  turnin 3373 "The Essence of Eranikus" object 148512 @69.9,53.5 map 1435 live optional
+
+step Fallen Hero of the Horde
+  zone map 1435    # Swamp of Sorrows
+  only Warrior
+  turnin 8425 "Voodoo Feathers" npc 7572 @34.3,66 map 1435 live
+
+step Jalinda Sprig
+  zone map 1428    # Burning Steppes
+  accept 4262 "Overmaster Pyron" npc 9561 @85.3,69.9 map 1428 live
+
+step Franclorn Forgewright
+  zone map 1428    # Burning Steppes
+  tip Franclorn Forgewright is a ghost: you only see him while you are dead yourself.
+  accept 3801 "Dark Iron Legacy" npc 8888 @28.9,28.9 map 1428 live
+  turnin 3801 "Dark Iron Legacy" npc 8888 @28.9,28.9 map 1428 live
+  accept 3802 "Dark Iron Legacy" npc 8888 @28.9,28.9 map 1428 live
+
+step Overmaster Pyron
+  zone map 1427    # Searing Gorge
+  kill 9026 "Overmaster Pyron" x1 quest 4262.1 @25.8,76.5 map 1427 live
+
+step Ragnar Thunderbrew
+  zone map 1426    # Dun Morogh
+  accept 4126 "Hurley Blackbreath" npc 1267 @46.7,52.4 map 1426 live
+
+step Royal Historian Archesonus
+  zone map 1455    # Ironforge
+  tip The start of the Ironforge chain worth more than 40,000 XP in Blackrock Depths.
+  accept 3702 "The Smoldering Ruins of Thaurissan" npc 8879 @38.7,55.4 map 1455 live
+
+step The Smoldering Ruins of Thaurissan
+  zone map 1455    # Ironforge
+  talk 8879 "Royal Historian Archesonus" quest 3702.1 @38.7,55.4 map 1455 live
+
+step Royal Historian Archesonus
+  zone map 1455    # Ironforge
+  turnin 3702 "The Smoldering Ruins of Thaurissan" npc 8879 @38.7,55.4 map 1455 live
+  accept 3701 "The Smoldering Ruins of Thaurissan" npc 8879 @38.7,55.4 map 1455 live
+
+step Yuka Screwspigot
+  zone map 1428    # Burning Steppes
+  accept 4136 "Ribbly Screwspigot" npc 9544 @66.06,21.95 map 1428 live
+
+step Maxwort Uberglint
+  zone map 1428    # Burning Steppes
+  accept 4123 "The Heart of the Mountain" npc 9536 @65.2,23.9 map 1428 live
+
+step The Smoldering Ruins of Thaurissan
+  zone map 1428    # Burning Steppes
+  interact 153556 "Information Recovered" quest 3701.1 @66.2,38.2 map 1428 live
+
+step Oralius
+  zone map 1428    # Burning Steppes
+  accept 4286 "The Good Stuff" npc 9177 @84.6,68.7 map 1428 live
+
+step Jalinda Sprig
+  zone map 1428    # Burning Steppes
+  turnin 4262 "Overmaster Pyron" npc 9561 @85.3,69.9 map 1428 live
+  accept 4263 "Incendius!" npc 9561 @85.3,69.9 map 1428 live
+
+step Royal Historian Archesonus
+  zone map 1455    # Ironforge
+  turnin 3701 "The Smoldering Ruins of Thaurissan" npc 8879 @38.7,55.4 map 1455 live
+
+step King Magni Bronzebeard
+  zone map 1455    # Ironforge
+  accept 4341 "Kharan Mighthammer" npc 2784 @39.3,55.9 map 1455 live
+
+step Atal'ai Exile
+  zone map 1425    # The Hinterlands
+  turnin 1446 "Jammal'an the Prophet" npc 5598 @33.6,75.2 map 1425 live
+
+step Yeh'kinya
+  zone map 1446    # Tanaris
+  turnin 3528 "The God Hakkar" npc 8579 @66.9,22.4 map 1446 live
+
+step Torwa Pathfinder
+  zone map 1446    # Tanaris
+  only Druid
+  turnin 9053 "A Better Ingredient" npc 9619 @27.5,42.7 map 1446 live
+
+step Brohann Caskbelly
+  zone map 1453    # Stormwind City
+  turnin 1475 "Into The Temple of Atal'Hakkar" npc 5384 @69.5,40.6 map 1453 live
+
+step Quest in Felwood to level 51
+  zone map 1448    # Felwood
+  when level<51
+  tip Next up at level 54.7: Blackrock Depths. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
+  tip Rather stay inside? Repeat Alcaz Prison: about 3 runs from 50.7 to 51 (an estimate).
+  goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
+  level 51
+
+step Quest in Winterspring to level 53.5
+  zone map 1452    # Winterspring
+  when level<53.5
+  tip Next up at level 54.7: Blackrock Depths. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
+  tip Rather stay inside? Repeat Alcaz Prison: about 30 runs from 51 to 53.5 (an estimate).
+  goto 62.3,36.6 "Everlook" r 80 live optional
+  level 53.5
+
+step Quest in Burning Steppes to level 54.7
+  zone map 1428    # Burning Steppes
+  when level<54.7
+  tip Next up at level 54.7: Blackrock Depths. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.7.
+  tip Rather stay inside? Repeat Alcaz Prison: about 18 runs from 53.5 to 54.7 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54.7
+
+step Blackrock Depths
+  zone map 1427    # Searing Gorge
+  tip Clear as far as Kharan Mighthammer. His story sends you home to Ironforge and back for the Emperor.
+  enter "Blackrock Depths" @26.8,72.6 map 1427 live
+
+step Inside Blackrock Depths
+  zone map 1427    # Searing Gorge
+  complete 3802 "Dark Iron Legacy" @26.8,72.6 map 1427 live group 5
+  turnin 3802 "Dark Iron Legacy" object 164689 @26.8,72.6 map 1427 live
+  complete 4136 "Ribbly Screwspigot" @26.8,72.6 map 1427 live group 5
+  complete 4123 "The Heart of the Mountain" @26.8,72.6 map 1427 live group 5
+  complete 4126 "Hurley Blackbreath" @26.8,72.6 map 1427 live group 5
+  complete 4263 "Incendius!" @26.8,72.6 map 1427 live group 5
+  complete 4286 "The Good Stuff" @26.8,72.6 map 1427 live group 5
+  accept 4201 "The Love Potion" npc 9500 @26.8,72.6 map 1427 live optional
+  complete 4201 "The Love Potion" @26.8,72.6 map 1427 live group 5 optional
+  turnin 4201 "The Love Potion" npc 9500 @26.8,72.6 map 1427 live optional
+  turnin 4341 "Kharan Mighthammer" npc 9021 @26.8,72.6 map 1427 live
+  accept 4342 "Kharan's Tale" npc 9021 @26.8,72.6 map 1427 live optional
+  turnin 4342 "Kharan's Tale" npc 9021 @26.8,72.6 map 1427 live optional
+  accept 4361 "The Bearer of Bad News" npc 9021 @26.8,72.6 map 1427 live optional
+
+step Jalinda Sprig
+  zone map 1428    # Burning Steppes
+  turnin 4263 "Incendius!" npc 9561 @85.3,69.9 map 1428 live
+
+step Oralius
+  zone map 1428    # Burning Steppes
+  turnin 4286 "The Good Stuff" npc 9177 @84.6,68.7 map 1428 live
+
+step Maxwort Uberglint
+  zone map 1428    # Burning Steppes
+  turnin 4123 "The Heart of the Mountain" npc 9536 @65.2,23.9 map 1428 live
+
+step Yuka Screwspigot
+  zone map 1428    # Burning Steppes
+  turnin 4136 "Ribbly Screwspigot" npc 9544 @66.06,21.95 map 1428 live
+
+step King Magni Bronzebeard
+  zone map 1455    # Ironforge
+  turnin 4361 "The Bearer of Bad News" npc 2784 @39.3,55.9 map 1455 live optional
+  accept 4362 "The Fate of the Kingdom" npc 2784 @39.3,55.9 map 1455 live
+
+step Ragnar Thunderbrew
+  zone map 1426    # Dun Morogh
+  turnin 4126 "Hurley Blackbreath" npc 1267 @46.7,52.4 map 1426 live
+
+step Quest in Felwood to level 51
+  zone map 1448    # Felwood
+  when level<51
+  tip Next up at level 54.7: Blackrock Depths, second run. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
+  tip Rather stay inside? Repeat Blackrock Depths: about 3 runs from 50.7 to 51 (an estimate).
+  goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
+  level 51
+
+step Quest in Winterspring to level 53.5
+  zone map 1452    # Winterspring
+  when level<53.5
+  tip Next up at level 54.7: Blackrock Depths, second run. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
+  tip Rather stay inside? Repeat Blackrock Depths: about 25 runs from 51 to 53.5 (an estimate).
+  goto 62.3,36.6 "Everlook" r 80 live optional
+  level 53.5
+
+step Quest in Burning Steppes to level 54.7
+  zone map 1428    # Burning Steppes
+  when level<54.7
+  tip Next up at level 54.7: Blackrock Depths, second run. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.7.
+  tip Rather stay inside? Repeat Blackrock Depths: about 14 runs from 53.5 to 54.7 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54.7
+
+step Blackrock Depths, second run
+  zone map 1427    # Searing Gorge
+  tip The Emperor run. Princess Moira must survive for The Fate of the Kingdom.
+  enter "Blackrock Depths" @26.8,72.6 map 1427 live
+
+step Inside Blackrock Depths, second run
+  zone map 1427    # Searing Gorge
+  complete 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live group 5
+  turnin 4362 "The Fate of the Kingdom" npc 8929 @26.8,72.6 map 1427 live
+  accept 4363 "The Princess's Surprise" npc 8929 @26.8,72.6 map 1427 live optional
+
+step King Magni Bronzebeard
+  zone map 1455    # Ironforge
+  when onquest 4363
+  turnin 4363 "The Princess's Surprise" npc 2784 @39.3,55.9 map 1455 live
+
+step Archmage Timear
+  zone map 1416    # Alterac Mountains
+  accept 97173 "Blackmaw Magic" npc 31439 @15.5,74 map 1416 live
+
+step Commander Truesong
+  zone map 1447    # Azshara
+  accept 92345 "Beneath Nordrassil" npc 239822 @11.8,78.3 map 1447 live
+
+step Mathrengyl Bearwalker
+  zone map 1457    # Darnassus
+  turnin 92345 "Beneath Nordrassil" npc 4217 @35.37,8.4 map 1457 live
+  accept 92344 "Get to the Roots of It" npc 4217 @35.37,8.4 map 1457 live
+
+step Ogtinc
+  zone map 1447    # Azshara
+  accept 92069 "Claws That Rend, Tusks that Gore" npc 8405 @42.3,42.6 map 1447 live
+
+step Lorekeeper Nok
+  zone map 1447    # Azshara
+  accept 92066 "The Twin Bears" npc 249853 @41.3,20.1 map 1447 live
+
+step Quest in Winterspring to level 53.5
+  zone map 1452    # Winterspring
+  when level<53.5
+  tip Next up at level 55: Blackmaw Hold. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
+  tip Rather stay inside? Repeat Blackrock Depths: about 25 runs from 51 to 53.5 (an estimate).
+  goto 62.3,36.6 "Everlook" r 80 live optional
+  level 53.5
+
+step Quest in Burning Steppes to level 54.4
+  zone map 1428    # Burning Steppes
+  when level<54.4
+  tip Next up at level 55: Blackmaw Hold. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
+  tip Rather stay inside? Repeat Blackrock Depths: about 11 runs from 53.5 to 54.4 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54.4
+
+step Quest in Western Plaguelands to level 55
+  zone map 1422    # Western Plaguelands
+  when level<55
+  tip Next up at level 55: Blackmaw Hold. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 55.
+  tip Rather stay inside? Repeat Blackrock Depths: about 8 runs from 54.4 to 55 (an estimate).
+  goto 42.9,85.1 "Chillwind Camp" r 80 live optional
+  level 55
+
+step Blackmaw Hold
+  zone map 1447    # Azshara
+  tip In northern Azshara. The Lost Memento starts from an item inside.
+  enter "Blackmaw Hold" @35,23.5 map 1447 live
+
+step Inside Blackmaw Hold
+  zone map 1447    # Azshara
+  complete 92066 "The Twin Bears" @35,23.5 map 1447 live group 5
+  complete 92069 "Claws That Rend, Tusks that Gore" @35,23.5 map 1447 live group 5
+  complete 97173 "Blackmaw Magic" @35,23.5 map 1447 live group 5
+  complete 92344 "Get to the Roots of It" @35,23.5 map 1447 live group 5
+  accept 92070 "A Lost Memento" item 249698 @35,23.5 map 1447 live optional
+  complete 92070 "A Lost Memento" @35,23.5 map 1447 live group 5 optional
+
+step Lorekeeper Nok
+  zone map 1447    # Azshara
+  turnin 92066 "The Twin Bears" npc 249853 @41.3,20.1 map 1447 live
+
+step Unele
+  zone map 1447    # Azshara
+  when onquest 92070
+  turnin 92070 "A Lost Memento" npc 249855 @43.2,18.1 map 1447 live
+
+step Ogtinc
+  zone map 1447    # Azshara
+  turnin 92069 "Claws That Rend, Tusks that Gore" npc 8405 @42.3,42.6 map 1447 live
+
+step Mathrengyl Bearwalker
+  zone map 1457    # Darnassus
+  turnin 92344 "Get to the Roots of It" npc 4217 @35.37,8.4 map 1457 live
+
+step Archmage Timear
+  zone map 1416    # Alterac Mountains
+  turnin 97173 "Blackmaw Magic" npc 31439 @15.5,74 map 1416 live
+
+step Latronicus Moonspear
+  zone map 1444    # Feralas
+  accept 7488 "Lethtendris's Web" npc 7877 @30.3,46.1 map 1444 live
+
+step Scholar Runethorn
+  zone map 1444    # Feralas
+  accept 7482 "Elven Legends" npc 14374 @31.17,43.92 map 1444 live
+
+step Azj'Tordin
+  zone map 1444    # Feralas
+  accept 7441 "Pusillin and the Elder Azj'Tordin" npc 14355 @76.9,37.4 map 1444 live
+
+step Quest in Un'Goro Crater to level 50.3
+  zone map 1449    # Un'Goro Crater
+  when level<50.3
+  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Tanaris & Un'Goro Crater" (50) and come back at 50.3.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 3 runs from 50 to 50.3 (an estimate).
+  goto 45.2,5.8 "Marshal's Refuge" r 80 live optional
+  level 50.3
+
+step Quest in Felwood to level 51
+  zone map 1448    # Felwood
+  when level<51
+  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Felwood & Feralas" (50-51) and come back at 51.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 6 runs from 50.3 to 51 (an estimate).
+  goto 62.5,24.2 "Talonbranch Glade" r 80 live optional
+  level 51
+
+step Quest in Winterspring to level 53.5
+  zone map 1452    # Winterspring
+  when level<53.5
+  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 22 runs from 51 to 53.5 (an estimate).
+  goto 62.3,36.6 "Everlook" r 80 live optional
+  level 53.5
+
+step Quest in Burning Steppes to level 54
+  zone map 1428    # Burning Steppes
+  when level<54
+  tip Next up at level 54: Dire Maul. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.
+  tip Rather stay inside? Repeat Blackmaw Hold: about 5 runs from 53.5 to 54 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54
+
+step Dire Maul
+  zone map 1444    # Feralas
+  tip Three wings: Pusillin and the web are in the East, the Ancient and the Prince in the West.
+  enter "Dire Maul" @62.3,25.5 map 1444 live
+
+step Inside Dire Maul
+  zone map 1444    # Feralas
+  complete 7488 "Lethtendris's Web" @62.3,25.5 map 1444 live group 5
+  complete 7441 "Pusillin and the Elder Azj'Tordin" @62.3,25.5 map 1444 live group 5
+  complete 7482 "Elven Legends" @62.3,25.5 map 1444 live group 5
+  accept 7461 "The Madness Within" npc 14358 @62.3,25.5 map 1444 live optional
+  complete 7461 "The Madness Within" @62.3,25.5 map 1444 live group 5 optional
+  turnin 7461 "The Madness Within" npc 14358 @62.3,25.5 map 1444 live optional
+  accept 7462 "The Treasure of the Shen'dralar" npc 14358 @62.3,25.5 map 1444 live optional
+  turnin 7462 "The Treasure of the Shen'dralar" object 179517 @62.3,25.5 map 1444 live optional
+  accept 7499 "Codex of Defense" item 18357 @62.3,25.5 map 1444 live optional only Warrior
+  turnin 7499 "Codex of Defense" npc 14383 @62.3,25.5 map 1444 live optional only Warrior
+  accept 7506 "The Emerald Dream..." item 18364 @62.3,25.5 map 1444 live optional only Druid
+  turnin 7506 "The Emerald Dream..." npc 14381 @62.3,25.5 map 1444 live optional only Druid
+
+step Azj'Tordin
+  zone map 1444    # Feralas
+  turnin 7441 "Pusillin and the Elder Azj'Tordin" npc 14355 @76.9,37.4 map 1444 live
+
+step Scholar Runethorn
+  zone map 1444    # Feralas
+  turnin 7482 "Elven Legends" npc 14374 @31.17,43.92 map 1444 live
+
+step Latronicus Moonspear
+  zone map 1444    # Feralas
+  turnin 7488 "Lethtendris's Web" npc 7877 @30.3,46.1 map 1444 live
+
+step Helendis Riverhorn
+  zone map 1428    # Burning Steppes
+  accept 4701 "Put Her Down" npc 9562 @85.7,69 map 1428 live
+
+step Kibler
+  zone map 1428    # Burning Steppes
+  accept 4729 "Kibler's Exotic Pets" npc 10260 @65.9,21.9 map 1428 live
+  accept 4862 "En-Ay-Es-Tee-Why" npc 10260 @65.9,21.9 map 1428 live
+
+step Ragged John
+  zone map 1428    # Burning Steppes
+  accept 4866 "Mother's Milk" npc 9563 @65.1,23.7 map 1428 live
+
+step Quest in Winterspring to level 53.5
+  zone map 1452    # Winterspring
+  when level<53.5
+  tip Next up at level 55.7: Blackrock Spire. For your level, open Polestar's guide "Winterspring, Un'Goro Crater, Felwood & Azshara" (51-54) and come back at 53.5.
+  tip Rather stay inside? Repeat Dire Maul: about 16 runs from 51.7 to 53.5 (an estimate).
+  goto 62.3,36.6 "Everlook" r 80 live optional
+  level 53.5
+
+step Quest in Burning Steppes to level 54.4
+  zone map 1428    # Burning Steppes
+  when level<54.4
+  tip Next up at level 55.7: Blackrock Spire. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
+  tip Rather stay inside? Repeat Dire Maul: about 9 runs from 53.5 to 54.4 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54.4
+
+step Quest in Western Plaguelands to level 55.7
+  zone map 1422    # Western Plaguelands
+  when level<55.7
+  tip Next up at level 55.7: Blackrock Spire. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 55.7.
+  tip Rather stay inside? Repeat Dire Maul: about 13 runs from 54.4 to 55.7 (an estimate).
+  goto 42.9,85.1 "Chillwind Camp" r 80 live optional
+  level 55.7
+
+step Blackrock Spire
+  zone map 1427    # Searing Gorge
+  tip The lower half. Bijou and Warosh are inside; Urok is a fight of its own, so finish the rest first.
+  enter "Blackrock Spire" @34.8,85.3 map 1427 live
+
+step Inside Blackrock Spire
+  zone map 1427    # Searing Gorge
+  complete 4701 "Put Her Down" @34.8,85.3 map 1427 live group 5
+  complete 4729 "Kibler's Exotic Pets" @34.8,85.3 map 1427 live group 5
+  complete 4862 "En-Ay-Es-Tee-Why" @34.8,85.3 map 1427 live group 5
+  complete 4866 "Mother's Milk" @34.8,85.3 map 1427 live group 5
+  accept 5001 "Bijou's Belongings" npc 10257 @34.8,85.3 map 1427 live optional
+  complete 5001 "Bijou's Belongings" @34.8,85.3 map 1427 live group 5 optional
+  turnin 5001 "Bijou's Belongings" npc 10257 @34.8,85.3 map 1427 live optional
+  accept 5002 "Message to Maxwell" npc 10257 @34.8,85.3 map 1427 live optional
+  accept 4867 "Urok Doomhowl" npc 10799 @34.8,85.3 map 1427 live optional
+  complete 4867 "Urok Doomhowl" @34.8,85.3 map 1427 live group 5 optional
+  turnin 4867 "Urok Doomhowl" npc 10799 @34.8,85.3 map 1427 live optional
+
+step Ragged John
+  zone map 1428    # Burning Steppes
+  turnin 4866 "Mother's Milk" npc 9563 @65.1,23.7 map 1428 live
+
+step Kibler
+  zone map 1428    # Burning Steppes
+  turnin 4729 "Kibler's Exotic Pets" npc 10260 @65.9,21.9 map 1428 live
+  turnin 4862 "En-Ay-Es-Tee-Why" npc 10260 @65.9,21.9 map 1428 live
+
+step Marshal Maxwell
+  zone map 1428    # Burning Steppes
+  when onquest 5002
+  turnin 5002 "Message to Maxwell" npc 9560 @84.6,69 map 1428 live
+
+step Helendis Riverhorn
+  zone map 1428    # Burning Steppes
+  turnin 4701 "Put Her Down" npc 9562 @85.7,69 map 1428 live
+
+step Caretaker Alen
+  zone map 1423    # Eastern Plaguelands
+  accept 5281 "The Restless Souls" npc 11038 @69.73,53.79 map 1423 live
+
+step Duke Nicholas Zverenhoff
+  zone map 1423    # Eastern Plaguelands
+  accept 5251 "The Archivist" npc 11039 @71.5,50 map 1423 live
+
+step Betina Bigglezink
+  zone map 1423    # Eastern Plaguelands
+  accept 5212 "The Flesh Does Not Lie" npc 11035 @71.6,50 map 1423 live
+
+step Leonid Barthalomew the Revered
+  zone map 1423    # Eastern Plaguelands
+  accept 5243 "Houses of the Holy" npc 11036 @71.8,48.5 map 1423 live
+
+step Smokey LaRue
+  zone map 1423    # Eastern Plaguelands
+  accept 5214 "The Great Ezra Grimm" npc 11033 @70.8,48.5 map 1423 live
+
+step Egan
+  zone map 1423    # Eastern Plaguelands
+  turnin 5281 "The Restless Souls" npc 11140 @11.4,26.5 map 1423 live
+  accept 5282 "The Restless Souls" npc 11140 @11.4,26.5 map 1423 live
+
+step Quest in Burning Steppes to level 54.4
+  zone map 1428    # Burning Steppes
+  when level<54.4
+  tip Next up at level 58: Stratholme. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
+  tip Rather stay inside? Repeat Dire Maul: about 4 runs from 54 to 54.4 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54.4
+
+step Quest in Western Plaguelands to level 57
+  zone map 1422    # Western Plaguelands
+  when level<57
+  tip Next up at level 58: Stratholme. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 57.
+  tip Rather stay inside? Repeat Dire Maul: about 26 runs from 54.4 to 57 (an estimate).
+  goto 42.9,85.1 "Chillwind Camp" r 80 live optional
+  level 57
+
+step Quest in Mount Hyjal to level 58
+  zone map 1452    # Mount Hyjal
+  when level<58
+  tip Next up at level 58: Stratholme. For your level, open Polestar's guide "Mount Hyjal" (57-59) and come back at 58.
+  tip Rather stay inside? Repeat Dire Maul: about 12 runs from 57 to 58 (an estimate).
+  goto 62.3,36.6 "Everlook, the way in" r 80 live optional
+  level 58
+
+step Stratholme
+  zone map 1423    # Eastern Plaguelands
+  tip The living side. Burn the Scarlet Archive after you kill Archivist Galford.
+  enter "Stratholme" @26.6,10.6 map 1423 live
+
+step Inside Stratholme
+  zone map 1423    # Eastern Plaguelands
+  complete 5212 "The Flesh Does Not Lie" @26.6,10.6 map 1423 live group 5
+  complete 5214 "The Great Ezra Grimm" @26.6,10.6 map 1423 live group 5
+  complete 5243 "Houses of the Holy" @26.6,10.6 map 1423 live group 5
+  complete 5251 "The Archivist" @26.6,10.6 map 1423 live group 5
+  complete 5282 "The Restless Souls" @26.6,10.6 map 1423 live group 5
+
+step Egan
+  zone map 1423    # Eastern Plaguelands
+  turnin 5282 "The Restless Souls" npc 11140 @11.4,26.5 map 1423 live
+
+step Smokey LaRue
+  zone map 1423    # Eastern Plaguelands
+  turnin 5214 "The Great Ezra Grimm" npc 11033 @70.8,48.5 map 1423 live
+
+step Leonid Barthalomew the Revered
+  zone map 1423    # Eastern Plaguelands
+  turnin 5243 "Houses of the Holy" npc 11036 @71.8,48.5 map 1423 live
+
+step Betina Bigglezink
+  zone map 1423    # Eastern Plaguelands
+  turnin 5212 "The Flesh Does Not Lie" npc 11035 @71.6,50 map 1423 live
+  accept 5529 "Plagued Hatchlings" npc 11035 @71.6,50 map 1423 live
+
+step Duke Nicholas Zverenhoff
+  zone map 1423    # Eastern Plaguelands
+  turnin 5251 "The Archivist" npc 11039 @71.5,50 map 1423 live
+
+step Weldon Barov
+  zone map 1422    # Western Plaguelands
+  accept 5343 "Barov Family Fortune" npc 11023 @43.3,83.8 map 1422 live
+
+step Eva Sarkhoff
+  zone map 1422    # Western Plaguelands
+  accept 5382 "Doctor Theolen Krastinov, the Butcher" npc 11216 @70.2,73.7 map 1422 live
+
+step Quest in Burning Steppes to level 54.4
+  zone map 1428    # Burning Steppes
+  when level<54.4
+  tip Next up at level 58: Scholomance. For your level, open Polestar's guide "Blasted Lands & Burning Steppes" (54) and come back at 54.4.
+  tip Rather stay inside? Repeat Dire Maul: about 4 runs from 54 to 54.4 (an estimate).
+  goto 84.3,68.3 "Morgan's Vigil" r 80 live optional
+  level 54.4
+
+step Quest in Western Plaguelands to level 57
+  zone map 1422    # Western Plaguelands
+  when level<57
+  tip Next up at level 58: Scholomance. For your level, open Polestar's guide "Western & Eastern Plaguelands, Winterspring & Felwood" (54-57) and come back at 57.
+  tip Rather stay inside? Repeat Stratholme: about 26 runs from 54.4 to 57 (an estimate).
+  goto 42.9,85.1 "Chillwind Camp" r 80 live optional
+  level 57
+
+step Quest in Mount Hyjal to level 58
+  zone map 1452    # Mount Hyjal
+  when level<58
+  tip Next up at level 58: Scholomance. For your level, open Polestar's guide "Mount Hyjal" (57-59) and come back at 58.
+  tip Rather stay inside? Repeat Stratholme: about 11 runs from 57 to 58 (an estimate).
+  goto 62.3,36.6 "Everlook, the way in" r 80 live optional
+  level 58
+
+step Scholomance
+  zone map 1422    # Western Plaguelands
+  tip The door may be locked: have someone with the Skeleton Key in the group. Repeat runs carry you the last stretch to 60.
+  enter "Scholomance" @69.9,74 map 1422 live
+
+step Inside Scholomance
+  zone map 1422    # Western Plaguelands
+  complete 5382 "Doctor Theolen Krastinov, the Butcher" @69.9,74 map 1422 live group 5
+  complete 5343 "Barov Family Fortune" @69.9,74 map 1422 live group 5
+  complete 5529 "Plagued Hatchlings" @69.9,74 map 1422 live group 5
+
+step Eva Sarkhoff
+  zone map 1422    # Western Plaguelands
+  turnin 5382 "Doctor Theolen Krastinov, the Butcher" npc 11216 @70.2,73.7 map 1422 live
+
+step Weldon Barov
+  zone map 1422    # Western Plaguelands
+  turnin 5343 "Barov Family Fortune" npc 11023 @43.3,83.8 map 1422 live
+
+step Betina Bigglezink
+  zone map 1423    # Eastern Plaguelands
+  turnin 5529 "Plagued Hatchlings" npc 11035 @71.6,50 map 1423 live
+
+step Quest in Mount Hyjal to level 59.3
+  zone map 1452    # Mount Hyjal
+  when level<59.3
+  tip Next up at level 60: the finish line. For your level, open Polestar's guide "Mount Hyjal" (57-59) and come back at 59.3.
+  tip Rather stay inside? Repeat Scholomance: about 26 runs from 57 to 59.3 (an estimate).
+  goto 62.3,36.6 "Everlook, the way in" r 80 live optional
+  level 59.3
+
+step Quest in Silithus to level 60
+  zone map 1451    # Silithus
+  when level<60
+  tip Next up at level 60: the finish line. For your level, open Polestar's guide "Silithus" (59-60) and come back at 60.
+  tip Rather stay inside? Repeat Scholomance: about 9 runs from 59.3 to 60 (an estimate).
+  goto 50.6,34.4 "Cenarion Hold" r 80 live optional
+  level 60

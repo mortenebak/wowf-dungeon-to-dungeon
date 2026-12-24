@@ -1,0 +1,311 @@
+# Dungeon to Dungeon, part 1 of 5.
+guide dungeon-to-dungeon/1-hall-of-thanes-to-deadmines
+title 1. Thanes to the Deadmines
+faction Alliance
+levels 13-21
+zone map 1436
+coords live
+keywords dungeon, dungeons, tank, warrior, druid, group, instance
+why The first three dungeons, with the Westfall chains that unlock the Deadmines quests.
+next dungeon-to-dungeon/2-wailing-caverns-to-wetlands
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  accept 92744 "Murloc Gills" npc 253092 @52.4,53.1 map 1436 live
+
+step Murloc Gills
+  zone map 1436    # Westfall
+  collect 254548 "Longshore Murloc Gill" x7 quest 92744.1 @43.9,9.4 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  turnin 92744 "Murloc Gills" npc 253092 @52.4,53.1 map 1436 live
+  accept 92742 "Testing the Wells" npc 253092 @52.4,53.1 map 1436 live
+
+step Testing the Wells
+  zone map 1436    # Westfall
+  collect 254547 "Molsen Farm Water Sample" x1 quest 92742.2 @46.1,38.2 map 1436 live
+  collect 254546 "Jansen Stead Water Sample" x1 quest 92742.1 @56.6,18.6 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  turnin 92742 "Testing the Wells" npc 253092 @52.4,53.1 map 1436 live
+  accept 92745 "The State of the Mines" npc 253092 @52.4,53.1 map 1436 live
+
+step The State of the Mines
+  zone map 1436    # Westfall
+  kill 1426 "Riverpaw Miner" x6 quest 92745.2 @29.8,48.8 map 1436 live
+  kill 1236 "Kobold Digger" x4 quest 92745.1 @44.9,20.4 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  turnin 92745 "The State of the Mines" npc 253092 @52.4,53.1 map 1436 live
+  accept 92747 "Moonbrook Espionage" npc 253092 @52.4,53.1 map 1436 live
+
+step Moonbrook Espionage
+  zone map 1436    # Westfall
+  collect 254676 "Suspicious Industrial Supplies" x8 quest 92747.1 @42.4,69.1 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  turnin 92747 "Moonbrook Espionage" npc 253092 @52.4,53.1 map 1436 live
+
+step Underground Map
+  zone map 1426    # Dun Morogh
+  tip The Dark Iron Spies sneak around here and one drops the map. No map after a few kills? Move on.
+  accept 96391 "Underground Map" item 274268 @77.5,61.2 map 1426 live optional
+
+step Earthseer Farsen
+  zone map 1426    # Dun Morogh
+  turnin 96391 "Underground Map" npc 264936 @64.8,58.4 map 1426 live optional
+  accept 96393 "Old Ironforge Incursion" npc 264936 @64.8,58.4 map 1426 live optional
+
+step Afadra Dunwall
+  zone map 1455    # Ironforge
+  accept 96394 "The Restless Dead" npc 264943 @33.2,47.9 map 1455 live
+
+step Thom Filch
+  zone map 1455    # Ironforge
+  accept 96403 "Important Heirlooms" npc 265003 @32.3,44.8 map 1455 live
+
+step Quest in Westfall to level 14.7
+  zone map 1436    # Westfall
+  when level<14.7
+  tip Next up at level 14.7: The Hall of Thanes. For your level, open Polestar's guide "Westfall" (12-17) and come back at 14.7.
+  goto 56.5,52.7 "Sentinel Hill" r 80 live optional
+  level 14.7
+
+step The Hall of Thanes
+  zone map 1455    # Ironforge
+  tip The door is inside Ironforge. Look in your bags for a Treaty of Understanding: it starts one more quest.
+  enter "The Hall of Thanes" @28.3,47.6 map 1455 live
+
+step Inside The Hall of Thanes
+  zone map 1455    # Ironforge
+  complete 96394 "The Restless Dead" @28.3,47.6 map 1455 live group 5
+  complete 96403 "Important Heirlooms" @28.3,47.6 map 1455 live group 5
+  complete 96393 "Old Ironforge Incursion" @28.3,47.6 map 1455 live group 5 optional
+  accept 96395 "An Ancient Grudge" npc 265002 @28.3,47.6 map 1455 live optional
+  complete 96395 "An Ancient Grudge" @28.3,47.6 map 1455 live group 5 optional
+  turnin 96395 "An Ancient Grudge" npc 265002 @28.3,47.6 map 1455 live optional
+  accept 98423 "The Treaty of Understanding" item 281030 @28.3,47.6 map 1455 live optional
+
+step Thom Filch
+  zone map 1455    # Ironforge
+  turnin 96403 "Important Heirlooms" npc 265003 @32.3,44.8 map 1455 live
+
+step Afadra Dunwall
+  zone map 1455    # Ironforge
+  turnin 96394 "The Restless Dead" npc 264943 @33.2,47.9 map 1455 live
+
+step King Magni Bronzebeard
+  zone map 1455    # Ironforge
+  when onquest 96393, 98423
+  turnin 96393 "Old Ironforge Incursion" npc 2784 @39.3,55.9 map 1455 live
+  turnin 98423 "The Treaty of Understanding" npc 2784 @39.3,55.9 map 1455 live
+
+step Gnoarn
+  zone map 1455    # Ironforge
+  accept 2041 "Speak with Shoni" npc 6569 @69.3,50.7 map 1455 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  tip This chain unlocks Edwin VanCleef and the Red Silk Bandanas. It is worth every step.
+  accept 65 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  accept 92748 "Explosive Consultation" npc 253092 @52.4,53.1 map 1436 live
+
+step Sprite Jumpsprocket
+  zone map 1453    # Stormwind City
+  turnin 92748 "Explosive Consultation" npc 11026 @61.76,30.48 map 1453 live
+  accept 92749 "A Dynamite Plan" npc 11026 @61.76,30.48 map 1453 live
+
+step A Dynamite Plan
+  zone map 1453    # Stormwind City
+  collect 4358 "Rough Dynamite" x10 quest 92749.1 @61.7,70.6 map 1453 live
+
+step Shoni the Shilent
+  zone map 1453    # Stormwind City
+  turnin 2041 "Speak with Shoni" npc 6579 @62.5,34.1 map 1453 live
+
+step Sprite Jumpsprocket
+  zone map 1453    # Stormwind City
+  turnin 92749 "A Dynamite Plan" npc 11026 @61.76,30.48 map 1453 live
+  accept 92750 "Detonation at a Distance" npc 11026 @61.76,30.48 map 1453 live
+
+step Wilder Thistlenettle
+  zone map 1453    # Stormwind City
+  accept 168 "Collecting Memories" npc 656 @70.2,40.9 map 1453 live
+  accept 167 "Oh Brother..." npc 656 @70.2,40.9 map 1453 live
+
+step Jasper Fel
+  zone map 1453    # Stormwind City
+  turnin 92750 "Detonation at a Distance" npc 1325 @79.98,70.02 map 1453 live
+  accept 92751 "Detonation at a Distance" npc 1325 @79.98,70.02 map 1453 live
+
+step Wiley the Black
+  zone map 1433    # Redridge Mountains
+  turnin 65 "The Defias Brotherhood" npc 266 @21.4,45.3 map 1433 live
+  accept 132 "The Defias Brotherhood" npc 266 @21.4,45.3 map 1433 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  turnin 132 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+  accept 135 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step Sprite Jumpsprocket
+  zone map 1453    # Stormwind City
+  turnin 92751 "Detonation at a Distance" npc 11026 @61.76,30.48 map 1453 live
+  accept 92752 "Explosive Consultation" npc 11026 @61.76,30.48 map 1453 live
+
+step Master Mathias Shaw
+  zone map 1453    # Stormwind City
+  turnin 135 "The Defias Brotherhood" npc 332 @78.3,70.9 map 1453 live
+  accept 141 "The Defias Brotherhood" npc 332 @78.3,70.9 map 1453 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  turnin 141 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+  accept 142 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  turnin 92752 "Explosive Consultation" npc 253092 @52.4,53.1 map 1436 live
+
+step The Defias Brotherhood
+  zone map 1436    # Westfall
+  collect 1381 "A Mysterious Message" x1 quest 142.1 @44.9,69.3 map 1436 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  turnin 142 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step The Defias Traitor
+  zone map 1436    # Westfall
+  accept 155 "The Defias Brotherhood" npc 467 @55.6,47.4 map 1436 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  turnin 155 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step Quest in Westfall to level 17.5
+  zone map 1436    # Westfall
+  when level<17.5
+  tip Next up at level 18.2: Ruins of Lordaeron. For your level, open Polestar's guide "Westfall" (12-17) and come back at 17.5.
+  tip Rather stay inside? Repeat The Hall of Thanes: about 10 runs from 14.2 to 17.5 (an estimate).
+  goto 56.5,52.7 "Sentinel Hill" r 80 live optional
+  level 17.5
+
+step Quest in Loch Modan to level 18.2
+  zone map 1432    # Loch Modan
+  when level<18.2
+  tip Next up at level 18.2: Ruins of Lordaeron. For your level, open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22) and come back at 18.2.
+  tip Rather stay inside? Repeat The Hall of Thanes: about 3 runs from 17.5 to 18.2 (an estimate).
+  goto 33.9,51 "Thelsamar" r 80 live optional
+  level 18.2
+
+step Ruins of Lordaeron
+  zone map 1420    # Tirisfal Glades
+  tip The door is in Horde land, in the ruins above the Undercity. Travel as a group and keep clear of the guards.
+  tip Three items found inside start quests worth 6,200 XP each. Check your bags before you leave.
+  enter "Ruins of Lordaeron" @63.2,67.5 map 1420 live
+
+step Inside Ruins of Lordaeron
+  zone map 1420    # Tirisfal Glades
+  accept 95250 "Abominable Creatures" npc 265701 @63.2,67.5 map 1420 live optional
+  complete 95250 "Abominable Creatures" @63.2,67.5 map 1420 live group 5 optional
+  turnin 95250 "Abominable Creatures" npc 265701 @63.2,67.5 map 1420 live optional
+  accept 92415 "Remember That I Love You" item 251270 @63.2,67.5 map 1420 live optional
+  accept 95189 "Crest of Lordaeron" item 268579 @63.2,67.5 map 1420 live optional
+  accept 95195 "Bloodied Insignia" item 268535 @63.2,67.5 map 1420 live optional
+  complete 95195 "Bloodied Insignia" @63.2,67.5 map 1420 live group 5 optional
+
+step Lady Dena Kennedy
+  zone map 1453    # Stormwind City
+  when onquest 95189
+  turnin 95189 "Crest of Lordaeron" npc 15991 @69.2,29.4 map 1453 live
+
+step Shoni the Shilent
+  zone map 1453    # Stormwind City
+  accept 2040 "Underground Assault" npc 6579 @62.5,34.1 map 1453 live
+
+step Orphan Matron Nightingale
+  zone map 1453    # Stormwind City
+  when onquest 92415
+  turnin 92415 "Remember That I Love You" npc 14450 @56.2,54.2 map 1453 live
+
+step General Marcus Jonathan
+  zone map 1453    # Stormwind City
+  when onquest 95195
+  turnin 95195 "Bloodied Insignia" npc 466 @69.1,82.7 map 1453 live
+
+step Scout Riell
+  zone map 1436    # Westfall
+  accept 214 "Red Silk Bandanas" npc 820 @56.6,47.3 map 1436 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  accept 166 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  accept 92753 "Destruction in Deadmines" npc 253092 @52.4,53.1 map 1436 live
+
+step Quest in Westfall to level 17.5
+  zone map 1436    # Westfall
+  when level<17.5
+  tip Next up at level 20.3: The Deadmines. For your level, open Polestar's guide "Westfall" (12-17) and come back at 17.5.
+  tip Rather stay inside? Repeat Ruins of Lordaeron: about 4 runs from 16.3 to 17.5 (an estimate).
+  goto 56.5,52.7 "Sentinel Hill" r 80 live optional
+  level 17.5
+
+step Quest in Loch Modan to level 20.3
+  zone map 1432    # Loch Modan
+  when level<20.3
+  tip Next up at level 20.3: The Deadmines. For your level, open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22) and come back at 20.3.
+  tip Rather stay inside? Repeat Ruins of Lordaeron: about 10 runs from 17.5 to 20.3 (an estimate).
+  goto 33.9,51 "Thelsamar" r 80 live optional
+  level 20.3
+
+step The Deadmines
+  zone map 1436    # Westfall
+  tip The portal lies deep in the mine below Moonbrook. VanCleef drops the Unsent Letter: open it.
+  enter "The Deadmines" @41.9,72.8 map 1436 live
+
+step Inside The Deadmines
+  zone map 1436    # Westfall
+  complete 214 "Red Silk Bandanas" @41.9,72.8 map 1436 live group 5
+  complete 168 "Collecting Memories" @41.9,72.8 map 1436 live group 5
+  complete 92753 "Destruction in Deadmines" @41.9,72.8 map 1436 live group 5
+  complete 167 "Oh Brother..." @41.9,72.8 map 1436 live group 5
+  complete 2040 "Underground Assault" @41.9,72.8 map 1436 live group 5
+  complete 166 "The Defias Brotherhood" @41.9,72.8 map 1436 live group 5
+  accept 373 "The Unsent Letter" item 2874 @41.9,72.8 map 1436 live optional
+
+step Alba Fairmoon
+  zone map 1436    # Westfall
+  turnin 92753 "Destruction in Deadmines" npc 253279 @38.6,83.7 map 1436 live
+
+step Gryan Stoutmantle
+  zone map 1436    # Westfall
+  turnin 166 "The Defias Brotherhood" npc 234 @56.2,47.5 map 1436 live
+
+step Scout Riell
+  zone map 1436    # Westfall
+  turnin 214 "Red Silk Bandanas" npc 820 @56.6,47.3 map 1436 live
+
+step Baros Alexston
+  zone map 1453    # Stormwind City
+  when onquest 373
+  turnin 373 "The Unsent Letter" npc 1646 @57.6,47.8 map 1453 live
+
+step Shoni the Shilent
+  zone map 1453    # Stormwind City
+  turnin 2040 "Underground Assault" npc 6579 @62.5,34.1 map 1453 live
+
+step Wilder Thistlenettle
+  zone map 1453    # Stormwind City
+  turnin 168 "Collecting Memories" npc 656 @70.2,40.9 map 1453 live
+  turnin 167 "Oh Brother..." npc 656 @70.2,40.9 map 1453 live

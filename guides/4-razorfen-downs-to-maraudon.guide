@@ -1,0 +1,585 @@
+# Dungeon to Dungeon, part 4 of 5.
+guide dungeon-to-dungeon/4-razorfen-downs-to-maraudon
+title 4. Razorfen Downs to Maraudon
+faction Alliance
+levels 38-49
+zone map 1413
+coords live
+keywords dungeon, dungeons, tank, warrior, druid, group, instance
+why Five dungeons with bigger gaps: expect to quest between the doors.
+next dungeon-to-dungeon/5-alcaz-prison-to-level-60
+
+step Quest in Arathi Highlands to level 38.6
+  zone map 1417    # Arathi Highlands
+  when level<38.6
+  tip Bring the Light opens at 39.
+  tip Next up at level 39: more quests for Razorfen Downs. For your level, open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39) and come back at 38.6.
+  tip Rather stay inside? Repeat The Drowned City: about 5 runs from 38 to 38.6 (an estimate).
+  goto 45.7,46.1 "Refuge Pointe" r 80 live optional
+  level 38.6
+
+step Quest in Desolace to level 39
+  zone map 1443    # Desolace
+  when level<39
+  tip Bring the Light opens at 39.
+  tip Next up at level 39: more quests for Razorfen Downs. For your level, open Polestar's guide "Desolace" (38-39) and come back at 39.
+  tip Rather stay inside? Repeat The Drowned City: about 4 runs from 38.6 to 39 (an estimate).
+  goto 64.7,10.5 "Nijel's Point" r 80 live optional
+  level 39
+
+step Archmage Lan'dalock
+  zone map 1416    # Alterac Mountains
+  accept 96773 "The Coldbringer's Eye" npc 20735 @15.3,73.9 map 1416 live
+
+step Archbishop Benedictus
+  zone map 1453    # Stormwind City
+  accept 3636 "Bring the Light" npc 1284 @50.2,45.6 map 1453 live
+
+step Myriam Moonsinger
+  zone map 1413    # The Barrens
+  accept 6626 "A Host of Evil" npc 12866 @49,95 map 1413 live
+
+step Quest in Arathi Highlands to level 38.6
+  zone map 1417    # Arathi Highlands
+  when level<38.6
+  tip Next up at level 39.8: Razorfen Downs. For your level, open Polestar's guide "Swamp of Sorrows, Hillsbrad Foothills, Alterac Mountains & Arathi Highlands" (37-39) and come back at 38.6.
+  tip Rather stay inside? Repeat The Drowned City: about 5 runs from 38 to 38.6 (an estimate).
+  goto 45.7,46.1 "Refuge Pointe" r 80 live optional
+  level 38.6
+
+step Quest in Desolace to level 39.2
+  zone map 1443    # Desolace
+  when level<39.2
+  tip Next up at level 39.8: Razorfen Downs. For your level, open Polestar's guide "Desolace" (38-39) and come back at 39.2.
+  tip Rather stay inside? Repeat The Drowned City: about 5 runs from 38.6 to 39.2 (an estimate).
+  goto 64.7,10.5 "Nijel's Point" r 80 live optional
+  level 39.2
+
+step Quest in Stranglethorn Vale to level 39.8
+  zone map 1434    # Stranglethorn Vale
+  when level<39.8
+  tip Next up at level 39.8: Razorfen Downs. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 39.8.
+  tip Rather stay inside? Repeat The Drowned City: about 6 runs from 39.2 to 39.8 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 39.8
+
+step Razorfen Downs
+  zone map 1413    # The Barrens
+  tip Belnistrasz inside starts a defence event: be ready for waves before you speak to him again.
+  enter "Razorfen Downs" @49.8,93 map 1413 live
+
+step Inside Razorfen Downs
+  zone map 1413    # The Barrens
+  complete 6626 "A Host of Evil" @49.8,93 map 1413 live group 5
+  complete 96773 "The Coldbringer's Eye" @49.8,93 map 1413 live group 5
+  complete 3636 "Bring the Light" @49.8,93 map 1413 live group 5
+  accept 3523 "Scourge of the Downs" npc 8516 @49.8,93 map 1413 live optional
+  turnin 3523 "Scourge of the Downs" npc 8516 @49.8,93 map 1413 live optional
+  accept 3525 "Extinguishing the Idol" npc 8516 @49.8,93 map 1413 live optional
+  complete 3525 "Extinguishing the Idol" @49.8,93 map 1413 live group 5 optional
+  turnin 3525 "Extinguishing the Idol" object 152097 @49.8,93 map 1413 live optional
+
+step Myriam Moonsinger
+  zone map 1413    # The Barrens
+  turnin 6626 "A Host of Evil" npc 12866 @49,95 map 1413 live
+
+step Ranath Nightstride
+  zone map 1416    # Alterac Mountains
+  accept 96771 "Vengeance of the Highborne" npc 268425 @17.8,66 map 1416 live
+
+step Archmage Lan'dalock
+  zone map 1416    # Alterac Mountains
+  turnin 96773 "The Coldbringer's Eye" npc 20735 @15.3,73.9 map 1416 live
+
+step Archbishop Benedictus
+  zone map 1453    # Stormwind City
+  turnin 3636 "Bring the Light" npc 1284 @50.2,45.6 map 1453 live
+
+step Ashe Amberhall
+  zone map 2548    # Riverglades
+  accept 94881 "Curious Trinkets" npc 257591 @66.7,81.1 map 2548 live
+  accept 94879 "Scraps of Knowledge" npc 257591 @66.7,81.1 map 2548 live
+
+step Curious Trinkets
+  zone map 2548    # Riverglades
+  collect 266425 "Twilight Charm" x25 quest 94881.1 @47.9,48.3 map 2548 live
+  collect 266424 "Twilight Page" x5 quest 94879.1 @48.1,47.3 map 2548 live
+
+step Ashe Amberhall
+  zone map 2548    # Riverglades
+  turnin 94881 "Curious Trinkets" npc 257591 @66.7,81.1 map 2548 live
+  accept 94907 "A Small Favor" npc 257591 @66.7,81.1 map 2548 live
+  turnin 94879 "Scraps of Knowledge" npc 257591 @66.7,81.1 map 2548 live
+
+step Demar Brant
+  zone map 2548    # Riverglades
+  accept 94886 "The Western Front" npc 257558 @66.6,81 map 2548 live
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  turnin 94886 "The Western Front" npc 258023 @30.6,49.1 map 2548 live
+  accept 94888 "No Soldier Left Behind" npc 258023 @30.6,49.1 map 2548 live
+
+step No Soldier Left Behind
+  zone map 2548    # Riverglades
+  complete 94888 "No Soldier Left Behind" @27.6,40.5 map 2548 live
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  turnin 94888 "No Soldier Left Behind" npc 258023 @30.6,49.1 map 2548 live
+  accept 94889 "Carving a Path" npc 258023 @30.6,49.1 map 2548 live
+
+step Carving a Path
+  zone map 2548    # Riverglades
+  kill 256795 "Twilight Fanatic" x8 quest 94889.1 @28.7,43.1 map 2548 live
+  kill 256799 "Twilight Champion" x8 quest 94889.3 @27.9,43.3 map 2548 live
+  kill 256797 "Twilight Corrupter" x8 quest 94889.2 @27.1,45 map 2548 live
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  turnin 94889 "Carving a Path" npc 258023 @30.6,49.1 map 2548 live
+  accept 94890 "Bring Me His Head" npc 258023 @30.6,49.1 map 2548 live
+
+step A Small Favor
+  zone map 2548    # Riverglades
+  kill 258652 "Twilight Thrall captured" x1 quest 94907.1 @26.6,47.7 map 2548 live
+  collect 265837 "Kilgar's Head" x1 quest 94890.1 @26.5,44.4 map 2548 live
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  turnin 94890 "Bring Me His Head" npc 258023 @30.6,49.1 map 2548 live
+  accept 94983 "Twilight Mementos" npc 258023 @30.6,49.1 map 2548 live
+
+step Demar Brant
+  zone map 2548    # Riverglades
+  accept 94982 "Eye of Mugg" npc 257558 @66.6,81 map 2548 live
+
+step Ashe Amberhall
+  zone map 2548    # Riverglades
+  turnin 94907 "A Small Favor" npc 257591 @66.7,81.1 map 2548 live
+  accept 94984 "Tome of Twilight" npc 257591 @66.7,81.1 map 2548 live
+
+step Quest in Desolace to level 39.2
+  zone map 1443    # Desolace
+  when level<39.2
+  tip Next up at level 43: Krol'dok Stronghold. For your level, open Polestar's guide "Desolace" (38-39) and come back at 39.2.
+  tip Rather stay inside? Repeat Razorfen Downs: about 2 runs from 39 to 39.2 (an estimate).
+  goto 64.7,10.5 "Nijel's Point" r 80 live optional
+  level 39.2
+
+step Quest in Stranglethorn Vale to level 41.5
+  zone map 1434    # Stranglethorn Vale
+  when level<41.5
+  tip Next up at level 43: Krol'dok Stronghold. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 41.5.
+  tip Rather stay inside? Repeat Razorfen Downs: about 21 runs from 39.2 to 41.5 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 41.5
+
+step Quest in Riverglades to level 43
+  zone map 2548    # Riverglades
+  when level<43
+  tip Next up at level 43: Krol'dok Stronghold. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 43.
+  tip Rather stay inside? Repeat Razorfen Downs: about 18 runs from 41.5 to 43 (an estimate).
+  goto 60.6,81.5 "Farholde Keep" r 80 live optional
+  level 43
+
+step Krol'dok Stronghold
+  zone map 2548    # Riverglades
+  tip Everything for this run is picked up in the Riverglades, close to the door.
+  enter "Krol'dok Stronghold" @37.5,38.2 map 2548 live
+
+step Inside Krol'dok Stronghold
+  zone map 2548    # Riverglades
+  complete 94983 "Twilight Mementos" @37.5,38.2 map 2548 live group 5
+  complete 94984 "Tome of Twilight" @37.5,38.2 map 2548 live group 5
+  complete 94982 "Eye of Mugg" @37.5,38.2 map 2548 live group 5
+  complete 96771 "Vengeance of the Highborne" @37.5,38.2 map 2548 live group 5
+  accept 94980 "Krol'dok Moulding" item 267138 @37.5,38.2 map 2548 live optional
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  turnin 94983 "Twilight Mementos" npc 258023 @30.6,49.1 map 2548 live
+
+step Prospector Stormpike
+  zone map 1455    # Ironforge
+  accept 707 "Ironband Wants You!" npc 1356 @74.6,11.9 map 1455 live
+
+step Ranath Nightstride
+  zone map 1416    # Alterac Mountains
+  turnin 96771 "Vengeance of the Highborne" npc 268425 @17.8,66 map 1416 live
+
+step Prospector Ironband
+  zone map 1432    # Loch Modan
+  turnin 707 "Ironband Wants You!" npc 1344 @65.9,65.6 map 1432 live
+  accept 738 "Find Agmond" npc 1344 @65.9,65.6 map 1432 live
+
+step Crumpled Map
+  zone map 1418    # Badlands
+  accept 720 "A Sign of Hope" object 2868 @53,34 map 1418 live
+
+step Prospector Ryedol
+  zone map 1418    # Badlands
+  turnin 720 "A Sign of Hope" npc 2910 @53.4,43.4 map 1418 live
+  accept 721 "A Sign of Hope" npc 2910 @53.4,43.4 map 1418 live
+
+step Rigglefuzz
+  zone map 1418    # Badlands
+  accept 2418 "Power Stones" npc 2817 @42.4,52.9 map 1418 live
+
+step Battered Dwarven Skeleton
+  zone map 1418    # Badlands
+  turnin 738 "Find Agmond" object 2875 @50.8,62.4 map 1418 live
+  accept 739 "Murdaloc" object 2875 @50.8,62.4 map 1418 live
+
+step Murdaloc
+  zone map 1418    # Badlands
+  kill 2945 "Murdaloc" x1 quest 739.1 @50.5,67.3 map 1418 live
+  kill 2893 "Stonevault Bonesnapper" x12 quest 739.2 @51.3,68.7 map 1418 live
+
+step Theldurin the Lost
+  zone map 1418    # Badlands
+  accept 709 "Solution to Doom" npc 2785 @51.2,76.7 map 1418 live
+
+step Prospector Ironband
+  zone map 1432    # Loch Modan
+  turnin 739 "Murdaloc" npc 1344 @65.9,65.6 map 1432 live
+  accept 704 "Agmond's Fate" npc 1344 @65.9,65.6 map 1432 live
+
+step Ashe Amberhall
+  zone map 2548    # Riverglades
+  turnin 94984 "Tome of Twilight" npc 257591 @66.7,81.1 map 2548 live
+
+step Demar Brant
+  zone map 2548    # Riverglades
+  turnin 94982 "Eye of Mugg" npc 257558 @66.6,81 map 2548 live
+
+step Alphonse Dumas
+  zone map 2548    # Riverglades
+  when onquest 94980
+  turnin 94980 "Krol'dok Moulding" npc 259250 @64.38,82.02 map 2548 live
+
+step Hammertoe Grez
+  zone map 1418    # Badlands
+  turnin 721 "A Sign of Hope" npc 2909 @37.8,10.6 map 1418 live
+  accept 722 "Amulet of Secrets" npc 2909 @37.8,10.6 map 1418 live
+
+step Quest in Stranglethorn Vale to level 41.5
+  zone map 1434    # Stranglethorn Vale
+  when level<41.5
+  tip Next up at level 43.2: Uldaman. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 41.5.
+  tip Rather stay inside? Repeat Krol'dok Stronghold: about 16 runs from 39.2 to 41.5 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 41.5
+
+step Quest in Riverglades to level 43.2
+  zone map 2548    # Riverglades
+  when level<43.2
+  tip Next up at level 43.2: Uldaman. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 43.2.
+  tip Rather stay inside? Repeat Krol'dok Stronghold: about 14 runs from 41.5 to 43.2 (an estimate).
+  goto 60.6,81.5 "Farholde Keep" r 80 live optional
+  level 43.2
+
+step Uldaman
+  zone map 1418    # Badlands
+  tip Agmond and much of the first quest work are in the outer caves, before the portal. The Shattered Necklace drops inside and starts the chain for run two.
+  enter "Uldaman" @44.5,12.2 map 1418 live
+
+step Inside Uldaman
+  zone map 1418    # Badlands
+  complete 2418 "Power Stones" @44.5,12.2 map 1418 live group 5
+  complete 704 "Agmond's Fate" @44.5,12.2 map 1418 live group 5
+  complete 709 "Solution to Doom" @44.5,12.2 map 1418 live group 5
+  complete 722 "Amulet of Secrets" @44.5,12.2 map 1418 live group 5
+  complete 1360 "Reclaimed Treasures" @44.5,12.2 map 1418 live group 5
+  accept 2198 "The Shattered Necklace" item 7666 @44.5,12.2 map 1418 live optional
+  accept 2240 "The Hidden Chamber" npc 6906 @44.5,12.2 map 1418 live optional
+  complete 2240 "The Hidden Chamber" @44.5,12.2 map 1418 live group 5 optional
+  accept 2278 "The Platinum Discs" object 131474 @44.5,12.2 map 1418 live optional
+  complete 2278 "The Platinum Discs" @44.5,12.2 map 1418 live group 5 optional
+  turnin 2278 "The Platinum Discs" object 131474 @44.5,12.2 map 1418 live optional
+  accept 2279 "The Platinum Discs" object 131474 @44.5,12.2 map 1418 live optional
+
+step Hammertoe Grez
+  zone map 1418    # Badlands
+  turnin 722 "Amulet of Secrets" npc 2909 @37.8,10.6 map 1418 live
+
+step Rigglefuzz
+  zone map 1418    # Badlands
+  turnin 2418 "Power Stones" npc 2817 @42.4,52.9 map 1418 live
+
+step Theldurin the Lost
+  zone map 1418    # Badlands
+  turnin 709 "Solution to Doom" npc 2785 @51.2,76.7 map 1418 live
+
+step Krom Stoutarm
+  zone map 1455    # Ironforge
+  turnin 1360 "Reclaimed Treasures" npc 6294 @74.4,9.7 map 1455 live
+
+step Prospector Stormpike
+  zone map 1455    # Ironforge
+  when onquest 2240
+  turnin 2240 "The Hidden Chamber" npc 1356 @74.6,11.9 map 1455 live
+
+step High Explorer Magellas
+  zone map 1455    # Ironforge
+  when onquest 2279
+  turnin 2279 "The Platinum Discs" npc 5387 @69.7,18.6 map 1455 live
+
+step Talvash del Kissel
+  zone map 1455    # Ironforge
+  turnin 2198 "The Shattered Necklace" npc 6826 @36.1,3.8 map 1455 live optional
+  accept 2199 "Lore for a Price" npc 6826 @36.1,3.8 map 1455 live
+
+step Lore for a Price
+  zone map 1455    # Ironforge
+  collect 2842 "Silver Bar" x5 quest 2199.1 @32.8,64.9 map 1455 live
+
+step Talvash del Kissel
+  zone map 1455    # Ironforge
+  turnin 2199 "Lore for a Price" npc 6826 @36.1,3.8 map 1455 live
+  accept 2200 "Back to Uldaman" npc 6826 @36.1,3.8 map 1455 live
+
+step Prospector Ironband
+  zone map 1432    # Loch Modan
+  turnin 704 "Agmond's Fate" npc 1344 @65.9,65.6 map 1432 live
+
+step Quest in Stranglethorn Vale to level 41.5
+  zone map 1434    # Stranglethorn Vale
+  when level<41.5
+  tip Next up at level 43.2: Uldaman, second run. For your level, open Polestar's guide "Dustwallow Marsh, Stranglethorn Vale & Swamp of Sorrows" (39-41) and come back at 41.5.
+  tip Rather stay inside? Repeat Uldaman: about 15 runs from 39.2 to 41.5 (an estimate).
+  goto 27.5,77.8 "Booty Bay" r 80 live optional
+  level 41.5
+
+step Quest in Riverglades to level 43.2
+  zone map 2548    # Riverglades
+  when level<43.2
+  tip Next up at level 43.2: Uldaman, second run. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 43.2.
+  tip Rather stay inside? Repeat Uldaman: about 13 runs from 41.5 to 43.2 (an estimate).
+  goto 60.6,81.5 "Farholde Keep" r 80 live optional
+  level 43.2
+
+step Uldaman, second run
+  zone map 1418    # Badlands
+  tip Same dungeon, new quests: the paladin remains and the three gems of the necklace.
+  enter "Uldaman" @44.5,12.2 map 1418 live
+
+step Inside Uldaman, second run
+  zone map 1418    # Badlands
+  turnin 2200 "Back to Uldaman" npc 6912 @44.5,12.2 map 1418 live
+  accept 2201 "Find the Gems" npc 6912 @44.5,12.2 map 1418 live optional
+  complete 2201 "Find the Gems" @44.5,12.2 map 1418 live group 5 optional
+
+step Klockmort Spannerspan
+  zone map 1455    # Ironforge
+  accept 2769 "The Brassbolts Brothers" npc 6169 @68.1,46.3 map 1455 live
+
+step Talvash's Scrying Bowl
+  zone map 1455    # Ironforge
+  when onquest 2201
+  turnin 2201 "Find the Gems" object 112877 @25.6,57 map 1455 live
+
+step Archmage Lan'dalock
+  zone map 1416    # Alterac Mountains
+  accept 96770 "The Witch Doctor's Head" npc 20735 @15.3,73.9 map 1416 live
+
+step Yeh'kinya
+  zone map 1446    # Tanaris
+  accept 3520 "Screecher Spirits" npc 8579 @66.9,22.4 map 1446 live
+
+step Wizzle Brassbolts
+  zone map 1441    # Thousand Needles
+  turnin 2769 "The Brassbolts Brothers" npc 4453 @78,77.1 map 1441 live
+  accept 2770 "Gahz'rilla" npc 4453 @78,77.1 map 1441 live
+
+step Screecher Spirits
+  zone map 1444    # Feralas
+  kill 8612 "Screecher Spirit" x3 quest 3520.1 @46.6,48.7 map 1444 live
+
+step Tabetha
+  zone map 1445    # Dustwallow Marsh
+  accept 2846 "Tiara of the Deep" npc 6546 @45.9,57.1 map 1445 live
+
+step Yeh'kinya
+  zone map 1446    # Tanaris
+  turnin 3520 "Screecher Spirits" npc 8579 @66.9,22.4 map 1446 live
+  accept 3527 "The Prophecy of Mosh'aru" npc 8579 @66.9,22.4 map 1446 live
+
+step Chief Engineer Bilgewhizzle
+  zone map 1446    # Tanaris
+  accept 2768 "Divino-matic Rod" npc 7407 @52.3,28.4 map 1446 live
+
+step Trenton Lighthammer
+  zone map 1446    # Tanaris
+  accept 3042 "Troll Temper" npc 7804 @51.4,28.7 map 1446 live
+
+step Tran'rek
+  zone map 1446    # Tanaris
+  accept 2865 "Scarab Shells" npc 7876 @51.5,26.7 map 1446 live
+
+step Quest in Riverglades to level 45
+  zone map 2548    # Riverglades
+  when level<45
+  tip Next up at level 46.1: Zul'Farrak. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 45.
+  tip Rather stay inside? Repeat Uldaman: about 24 runs from 42.1 to 45 (an estimate).
+  goto 60.6,81.5 "Farholde Keep" r 80 live optional
+  level 45
+
+step Quest in Badlands to level 45.7
+  zone map 1418    # Badlands
+  when level<45.7
+  tip Next up at level 46.1: Zul'Farrak. For your level, open Polestar's guide "Badlands" (45-46) and come back at 45.7.
+  tip Rather stay inside? Repeat Uldaman: about 7 runs from 45 to 45.7 (an estimate).
+  goto 53.4,43.4 "the Badlands" r 80 live optional
+  level 45.7
+
+step Quest in Feralas to level 46.1
+  zone map 1444    # Feralas
+  when level<46.1
+  tip Next up at level 46.1: Zul'Farrak. For your level, open Polestar's guide "Feralas" (45-46) and come back at 46.1.
+  tip Rather stay inside? Repeat Uldaman: about 4 runs from 45.7 to 46.1 (an estimate).
+  goto 30.2,43.2 "Feathermoon Stronghold" r 80 live optional
+  level 46.1
+
+step Zul'Farrak
+  zone map 1446    # Tanaris
+  tip Gahz'rilla only comes when the gong is rung with the Mallet of Zul'Farrak: ask your group who has it.
+  enter "Zul'Farrak" @39.8,21.8 map 1446 live
+
+step Inside Zul'Farrak
+  zone map 1446    # Tanaris
+  complete 2865 "Scarab Shells" @39.8,21.8 map 1446 live group 5
+  complete 3042 "Troll Temper" @39.8,21.8 map 1446 live group 5
+  complete 2846 "Tiara of the Deep" @39.8,21.8 map 1446 live group 5
+  complete 96770 "The Witch Doctor's Head" @39.8,21.8 map 1446 live group 5
+  complete 2768 "Divino-matic Rod" @39.8,21.8 map 1446 live group 5
+  complete 3527 "The Prophecy of Mosh'aru" @39.8,21.8 map 1446 live group 5
+  complete 2770 "Gahz'rilla" @39.8,21.8 map 1446 live group 5
+
+step Trenton Lighthammer
+  zone map 1446    # Tanaris
+  turnin 3042 "Troll Temper" npc 7804 @51.4,28.7 map 1446 live
+
+step Tran'rek
+  zone map 1446    # Tanaris
+  turnin 2865 "Scarab Shells" npc 7876 @51.5,26.7 map 1446 live
+
+step Chief Engineer Bilgewhizzle
+  zone map 1446    # Tanaris
+  turnin 2768 "Divino-matic Rod" npc 7407 @52.3,28.4 map 1446 live
+
+step Yeh'kinya
+  zone map 1446    # Tanaris
+  turnin 3527 "The Prophecy of Mosh'aru" npc 8579 @66.9,22.4 map 1446 live
+
+step Wizzle Brassbolts
+  zone map 1441    # Thousand Needles
+  turnin 2770 "Gahz'rilla" npc 4453 @78,77.1 map 1441 live
+
+step Archmage Tervosh
+  zone map 1445    # Dustwallow Marsh
+  accept 7070 "Shadowshard Fragments" npc 4967 @66.4,49.3 map 1445 live
+
+step Tabetha
+  zone map 1445    # Dustwallow Marsh
+  turnin 2846 "Tiara of the Deep" npc 6546 @45.9,57.1 map 1445 live
+
+step Archmage Lan'dalock
+  zone map 1416    # Alterac Mountains
+  turnin 96770 "The Witch Doctor's Head" npc 20735 @15.3,73.9 map 1416 live
+
+step Willow
+  zone map 1443    # Desolace
+  accept 7028 "Twisted Evils" npc 13656 @62.1,39.5 map 1443 live
+
+step Keeper Marandis
+  zone map 1442    # Stonetalon Mountains
+  accept 7065 "Corruption of Earth and Seed" npc 13698 @38.5,85.5 map 1442 live
+
+step Talendria
+  zone map 1443    # Desolace
+  accept 7041 "Vyletongue Corruption" npc 11715 @68.4,9 map 1443 live
+
+step Centaur Pariah
+  zone map 1443    # Desolace
+  accept 7067 "The Pariah's Instructions" npc 13717 @47.02,86.9 map 1443 live
+
+step Cavindra
+  zone map 1443    # Desolace
+  accept 7044 "Legends of Maraudon" npc 13697 @31.9,63.8 map 1443 live
+
+step Quest in Riverglades to level 45
+  zone map 2548    # Riverglades
+  when level<45
+  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Riverglades" (42-45) and come back at 45.
+  tip Rather stay inside? Repeat Zul'Farrak: about 8 runs from 44.1 to 45 (an estimate).
+  goto 60.6,81.5 "Farholde Keep" r 80 live optional
+  level 45
+
+step Quest in Badlands to level 45.7
+  zone map 1418    # Badlands
+  when level<45.7
+  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Badlands" (45-46) and come back at 45.7.
+  tip Rather stay inside? Repeat Zul'Farrak: about 7 runs from 45 to 45.7 (an estimate).
+  goto 53.4,43.4 "the Badlands" r 80 live optional
+  level 45.7
+
+step Quest in Feralas to level 46.7
+  zone map 1444    # Feralas
+  when level<46.7
+  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Feralas" (45-46) and come back at 46.7.
+  tip Rather stay inside? Repeat Zul'Farrak: about 10 runs from 45.7 to 46.7 (an estimate).
+  goto 30.2,43.2 "Feathermoon Stronghold" r 80 live optional
+  level 46.7
+
+step Quest in Tanaris to level 48.1
+  zone map 1446    # Tanaris
+  when level<48.1
+  tip Next up at level 48.1: Maraudon. For your level, open Polestar's guide "Tanaris & South-west Azshara" (46-48) and come back at 48.1.
+  tip Rather stay inside? Repeat Zul'Farrak: about 15 runs from 46.7 to 48.1 (an estimate).
+  goto 51,29.3 "Gadgetzan" r 80 live optional
+  level 48.1
+
+step Maraudon
+  zone map 1443    # Desolace
+  tip Free Celebras inside for the Scepter of Celebras, and speak to Zaetar's Spirit at the end.
+  enter "Maraudon" @31,60.8 map 1443 live
+
+step Inside Maraudon
+  zone map 1443    # Desolace
+  complete 7070 "Shadowshard Fragments" @31,60.8 map 1443 live group 5
+  complete 7028 "Twisted Evils" @31,60.8 map 1443 live group 5
+  complete 7041 "Vyletongue Corruption" @31,60.8 map 1443 live group 5
+  complete 7067 "The Pariah's Instructions" @31,60.8 map 1443 live group 5
+  complete 7065 "Corruption of Earth and Seed" @31,60.8 map 1443 live group 5
+  complete 7044 "Legends of Maraudon" @31,60.8 map 1443 live group 5
+  turnin 7044 "Legends of Maraudon" npc 13716 @31,60.8 map 1443 live
+  accept 7046 "The Scepter of Celebras" npc 13716 @31,60.8 map 1443 live optional
+  complete 7046 "The Scepter of Celebras" @31,60.8 map 1443 live group 5 optional
+  turnin 7046 "The Scepter of Celebras" npc 13716 @31,60.8 map 1443 live optional
+  accept 7066 "Seed of Life" npc 12238 @31,60.8 map 1443 live optional
+
+step Centaur Pariah
+  zone map 1443    # Desolace
+  turnin 7067 "The Pariah's Instructions" npc 13717 @47.02,86.9 map 1443 live
+
+step Willow
+  zone map 1443    # Desolace
+  turnin 7028 "Twisted Evils" npc 13656 @62.1,39.5 map 1443 live
+
+step Keeper Marandis
+  zone map 1442    # Stonetalon Mountains
+  turnin 7065 "Corruption of Earth and Seed" npc 13698 @38.5,85.5 map 1442 live
+
+step Talendria
+  zone map 1443    # Desolace
+  turnin 7041 "Vyletongue Corruption" npc 11715 @68.4,9 map 1443 live
+
+step Archmage Tervosh
+  zone map 1445    # Dustwallow Marsh
+  turnin 7070 "Shadowshard Fragments" npc 4967 @66.4,49.3 map 1445 live
+
+step Keeper Remulos
+  zone map 1450    # Moonglade
+  when onquest 7066
+  turnin 7066 "Seed of Life" npc 11832 @36.1,41.8 map 1450 live

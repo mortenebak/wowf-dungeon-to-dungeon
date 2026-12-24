@@ -1,0 +1,381 @@
+# Dungeon to Dungeon, part 2 of 5.
+guide dungeon-to-dungeon/2-wailing-caverns-to-wetlands
+title 2. Wailing Caverns to Wetlands
+faction Alliance
+levels 21-30
+zone map 1413
+coords live
+keywords dungeon, dungeons, tank, warrior, druid, group, instance
+why Four dungeons where the quests pay close to a level each.
+next dungeon-to-dungeon/3-razorfen-kraul-to-drowned-city
+
+step Crane Operator Bigglefuzz
+  zone map 1413    # The Barrens
+  accept 959 "Trouble at the Docks" npc 3665 @63,37.6 map 1413 live
+
+step Mebok Mizzyrix
+  zone map 1413    # The Barrens
+  accept 865 "Raptor Horns" npc 3446 @62.3,37.7 map 1413 live
+
+step Raptor Horns
+  zone map 1413    # The Barrens
+  collect 5055 "Intact Raptor Horn" x5 quest 865.1 @45.2,14.5 map 1413 live
+
+step Mebok Mizzyrix
+  zone map 1413    # The Barrens
+  turnin 865 "Raptor Horns" npc 3446 @62.3,37.7 map 1413 live
+  accept 1491 "Smart Drinks" npc 3446 @62.3,37.7 map 1413 live
+
+step Nalpak
+  zone map 1413    # The Barrens
+  accept 1486 "Deviate Hides" npc 5767 @46,35.7 map 1413 live
+
+step Ebru
+  zone map 1413    # The Barrens
+  accept 1487 "Deviate Eradication" npc 5768 @46,35.7 map 1413 live
+
+step Quest in Loch Modan to level 20.5
+  zone map 1432    # Loch Modan
+  when level<20.5
+  tip Next up at level 20.5: Wailing Caverns. For your level, open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22) and come back at 20.5.
+  tip Rather stay inside? Repeat The Deadmines: about 0 run from 21 to 20.5 (an estimate).
+  goto 33.9,51 "Thelsamar" r 80 live optional
+  level 20.5
+
+step Wailing Caverns
+  zone map 1413    # The Barrens
+  tip Long trip for the Alliance: sail to Theramore and cross the Barrens. Deviate Hides may need a second run.
+  enter "Wailing Caverns" @46.6,35.7 map 1413 live
+
+step Inside Wailing Caverns
+  zone map 1413    # The Barrens
+  complete 1486 "Deviate Hides" @46.6,35.7 map 1413 live group 5
+  complete 959 "Trouble at the Docks" @46.6,35.7 map 1413 live group 5
+  complete 1491 "Smart Drinks" @46.6,35.7 map 1413 live group 5
+  complete 1487 "Deviate Eradication" @46.6,35.7 map 1413 live group 5
+  accept 6981 "The Glowing Shard" item 10441 @46.6,35.7 map 1413 live optional
+  complete 6981 "The Glowing Shard" @46.6,35.7 map 1413 live group 5 optional
+
+step Nalpak
+  zone map 1413    # The Barrens
+  turnin 1486 "Deviate Hides" npc 5767 @46,35.7 map 1413 live
+
+step Ebru
+  zone map 1413    # The Barrens
+  turnin 1487 "Deviate Eradication" npc 5768 @46,35.7 map 1413 live
+
+step Falla Sagewind
+  zone map 1413    # The Barrens
+  when onquest 6981
+  turnin 6981 "The Glowing Shard" npc 8418 @48.2,32.8 map 1413 live
+
+step Mebok Mizzyrix
+  zone map 1413    # The Barrens
+  turnin 1491 "Smart Drinks" npc 3446 @62.3,37.7 map 1413 live
+
+step Crane Operator Bigglefuzz
+  zone map 1413    # The Barrens
+  turnin 959 "Trouble at the Docks" npc 3665 @63,37.6 map 1413 live
+
+step Argos Nightwhisper
+  zone map 1453    # Stormwind City
+  accept 3765 "The Corruption Abroad" npc 4984 @36.2,67.4 map 1453 live
+
+step Shoni the Shilent
+  zone map 1453    # Stormwind City
+  accept 2928 "Gyrodrillmatic Excavationators" npc 6579 @62.5,34.1 map 1453 live
+
+step Gerrig Bonegrip
+  zone map 1455    # Ironforge
+  accept 971 "Knowledge in the Deeps" npc 2786 @50.5,5.8 map 1455 live
+
+step Argent Guard Manados
+  zone map 1457    # Darnassus
+  accept 1199 "Twilight Falls" npc 4784 @55.2,23.9 map 1457 live
+
+step Dawnwatcher Shaedlass
+  zone map 1457    # Darnassus
+  accept 1198 "In Search of Thaelrid" npc 4786 @55.5,24.6 map 1457 live
+
+step Gershala Nightwhisper
+  zone map 1439    # Darkshore
+  turnin 3765 "The Corruption Abroad" npc 8997 @38.3,43.1 map 1439 live
+  accept 1275 "Researching the Corruption" npc 8997 @38.3,43.1 map 1439 live
+
+step Quest in Loch Modan to level 22
+  zone map 1432    # Loch Modan
+  when level<22
+  tip Next up at level 25.2: Blackfathom Deeps. For your level, open Polestar's guide "Loch Modan, Redridge Mountains & Westfall" (18-22) and come back at 22.
+  tip Rather stay inside? Repeat Wailing Caverns: about 4 runs from 21.2 to 22 (an estimate).
+  goto 33.9,51 "Thelsamar" r 80 live optional
+  level 22
+
+step Quest in Darkshore to level 23
+  zone map 1439    # Darkshore
+  when level<23
+  tip Next up at level 25.2: Blackfathom Deeps. For your level, open Polestar's guide "Darkshore" (21-23) and come back at 23.
+  tip Rather stay inside? Repeat Wailing Caverns: about 5 runs from 22 to 23 (an estimate).
+  goto 36.3,45.6 "Auberdine" r 80 live optional
+  level 23
+
+step Quest in Ashenvale to level 25.2
+  zone map 1440    # Ashenvale
+  when level<25.2
+  tip Next up at level 25.2: Blackfathom Deeps. For your level, open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26) and come back at 25.2.
+  tip Rather stay inside? Repeat Wailing Caverns: about 14 runs from 23 to 25.2 (an estimate).
+  goto 34.4,48 "Astranaar" r 80 live optional
+  level 25.2
+
+step Blackfathom Deeps
+  zone map 1440    # Ashenvale
+  tip The ruins are partly under water. Speak to Argent Guard Thaelrid inside: he gives the best quest of the run.
+  enter "Blackfathom Deeps" @15.1,13.2 map 1440 live
+
+step Inside Blackfathom Deeps
+  zone map 1440    # Ashenvale
+  complete 971 "Knowledge in the Deeps" @15.1,13.2 map 1440 live group 5
+  complete 1275 "Researching the Corruption" @15.1,13.2 map 1440 live group 5
+  complete 1199 "Twilight Falls" @15.1,13.2 map 1440 live group 5
+  turnin 1198 "In Search of Thaelrid" npc 4787 @15.1,13.2 map 1440 live
+  accept 1200 "Blackfathom Villainy" npc 4787 @15.1,13.2 map 1440 live optional
+  complete 1200 "Blackfathom Villainy" @15.1,13.2 map 1440 live group 5 optional
+
+step Gershala Nightwhisper
+  zone map 1439    # Darkshore
+  turnin 1275 "Researching the Corruption" npc 8997 @38.3,43.1 map 1439 live
+
+step Dawnwatcher Selgorm
+  zone map 1457    # Darnassus
+  when onquest 1200
+  turnin 1200 "Blackfathom Villainy" npc 4783 @55.9,24.4 map 1457 live
+
+step Argent Guard Manados
+  zone map 1457    # Darnassus
+  turnin 1199 "Twilight Falls" npc 4784 @55.2,23.9 map 1457 live
+
+step Motley Garmason
+  zone map 1437    # Wetlands
+  accept 303 "The Dark Iron War" npc 1074 @49.6,18.1 map 1437 live
+
+step The Dark Iron War
+  zone map 1437    # Wetlands
+  kill 1051 "Dark Iron Dwarf" x15 quest 303.1 @48.1,16.8 map 1437 live
+  kill 1052 "Dark Iron Saboteur" x5 quest 303.3 @47.5,16.7 map 1437 live
+  kill 1053 "Dark Iron Tunneler" x5 quest 303.2 @46.9,16.6 map 1437 live
+  kill 1054 "Dark Iron Demolitionist" x5 quest 303.4 @47,17.8 map 1437 live
+
+step Motley Garmason
+  zone map 1437    # Wetlands
+  turnin 303 "The Dark Iron War" npc 1074 @49.6,18.1 map 1437 live
+  accept 378 "The Fury Runs Deep" npc 1074 @49.6,18.1 map 1437 live
+
+step Gerrig Bonegrip
+  zone map 1455    # Ironforge
+  turnin 971 "Knowledge in the Deeps" npc 2786 @50.5,5.8 map 1455 live
+
+step High Tinker Mekkatorque
+  zone map 1455    # Ironforge
+  accept 2929 "The Grand Betrayal" npc 7937 @69,49.1 map 1455 live
+
+step Guard Berton
+  zone map 1433    # Redridge Mountains
+  accept 386 "What Comes Around..." npc 859 @21.2,46.7 map 1433 live
+
+step Councilman Millstipe
+  zone map 1431    # Duskwood
+  accept 377 "Crime and Punishment" npc 270 @71.9,47.6 map 1431 live
+
+step Nikova Raskol
+  zone map 1453    # Stormwind City
+  accept 388 "The Color of Blood" npc 1721 @75.4,62.8 map 1453 live
+
+step Baros Alexston
+  zone map 1453    # Stormwind City
+  accept 389 "Bazil Thredd" npc 1646 @57.6,47.8 map 1453 live
+
+step Warden Thelwater
+  zone map 1453    # Stormwind City
+  turnin 389 "Bazil Thredd" npc 1719 @51.3,68.7 map 1453 live
+  accept 387 "Quell the Uprising" npc 1719 @51.3,68.7 map 1453 live
+  accept 391 "The Stockade Riots" npc 1719 @51.3,68.7 map 1453 live
+
+step High Sorcerer Andromath
+  zone map 1453    # Stormwind City
+  accept 92489 "Power Overwhelming" npc 5694 @48.8,87.6 map 1453 live
+
+step Shylamiir
+  zone map 1453    # Stormwind City
+  accept 92456 "A Green Sample" npc 5502 @31.2,62.76 map 1453 live
+
+step Quest in Darkshore to level 23
+  zone map 1439    # Darkshore
+  when level<23
+  tip Next up at level 26.1: The Stockade. For your level, open Polestar's guide "Darkshore" (21-23) and come back at 23.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 3 runs from 22.1 to 23 (an estimate).
+  goto 36.3,45.6 "Auberdine" r 80 live optional
+  level 23
+
+step Quest in Ashenvale to level 26.1
+  zone map 1440    # Ashenvale
+  when level<26.1
+  tip Next up at level 26.1: The Stockade. For your level, open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26) and come back at 26.1.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 12 runs from 23 to 26.1 (an estimate).
+  goto 34.4,48 "Astranaar" r 80 live optional
+  level 26.1
+
+step The Stockade
+  zone map 1453    # Stormwind City
+  tip Short, and inside Stormwind. Every pack has runners: keep them away from the next cell.
+  enter "The Stockade" @50.8,67 map 1453 live
+
+step Inside The Stockade
+  zone map 1453    # Stormwind City
+  complete 386 "What Comes Around..." @50.8,67 map 1453 live group 5
+  complete 377 "Crime and Punishment" @50.8,67 map 1453 live group 5
+  complete 387 "Quell the Uprising" @50.8,67 map 1453 live group 5
+  complete 388 "The Color of Blood" @50.8,67 map 1453 live group 5
+  complete 378 "The Fury Runs Deep" @50.8,67 map 1453 live group 5
+  complete 391 "The Stockade Riots" @50.8,67 map 1453 live group 5
+
+step Warden Thelwater
+  zone map 1453    # Stormwind City
+  turnin 387 "Quell the Uprising" npc 1719 @51.3,68.7 map 1453 live
+  turnin 391 "The Stockade Riots" npc 1719 @51.3,68.7 map 1453 live
+
+step Nikova Raskol
+  zone map 1453    # Stormwind City
+  turnin 388 "The Color of Blood" npc 1721 @75.4,62.8 map 1453 live
+
+step Councilman Millstipe
+  zone map 1431    # Duskwood
+  turnin 377 "Crime and Punishment" npc 270 @71.9,47.6 map 1431 live
+
+step Guard Berton
+  zone map 1433    # Redridge Mountains
+  turnin 386 "What Comes Around..." npc 859 @21.2,46.7 map 1433 live
+
+step Dorin Songblade
+  zone map 1433    # Redridge Mountains
+  accept 95772 "Songblade Search" npc 956 @25.55,46.62 map 1433 live
+
+step James Halloran
+  zone map 1437    # Wetlands
+  accept 484 "Young Crocolisk Skins" npc 2094 @8.4,55.8 map 1437 live
+
+step Young Crocolisk Skins
+  zone map 1437    # Wetlands
+  collect 3397 "Young Crocolisk Skin" x6 quest 484.1 @15,50.6 map 1437 live
+
+step Caitlin Grassman
+  zone map 1437    # Wetlands
+  accept 95647 "Lost in the Thicket Things" npc 1480 @11.8,58.7 map 1437 live
+
+step First Mate Fitzsimmons
+  zone map 1437    # Wetlands
+  accept 463 "The Greenwarden" npc 1239 @10.8,59.7 map 1437 live
+
+step James Halloran
+  zone map 1437    # Wetlands
+  turnin 484 "Young Crocolisk Skins" npc 2094 @8.4,55.8 map 1437 live
+  accept 98815 "Highland Hides" npc 2094 @8.4,55.8 map 1437 live
+
+step Rethiel the Greenwarden
+  zone map 1437    # Wetlands
+  turnin 463 "The Greenwarden" npc 1244 @56.2,40.5 map 1437 live
+  accept 276 "Tramping Paws" npc 1244 @56.2,40.5 map 1437 live
+
+step Tramping Paws
+  zone map 1437    # Wetlands
+  kill 1008 "Mosshide Mongrel" x10 quest 276.2 @62.2,64.1 map 1437 live
+  kill 1007 "Mosshide Gnoll" x15 quest 276.1 @62.4,69.4 map 1437 live
+
+step Rethiel the Greenwarden
+  zone map 1437    # Wetlands
+  turnin 276 "Tramping Paws" npc 1244 @56.2,40.5 map 1437 live
+  accept 277 "Fire Taboo" npc 1244 @56.2,40.5 map 1437 live
+
+step Fire Taboo
+  zone map 1437    # Wetlands
+  collect 2611 "Crude Flint" x9 quest 277.1 @40.3,33.2 map 1437 live
+
+step Rethiel the Greenwarden
+  zone map 1437    # Wetlands
+  turnin 277 "Fire Taboo" npc 1244 @56.2,40.5 map 1437 live
+  accept 275 "Blisters on the Land" npc 1244 @56.2,40.5 map 1437 live
+
+step Motley Garmason
+  zone map 1437    # Wetlands
+  turnin 378 "The Fury Runs Deep" npc 1074 @49.6,18.1 map 1437 live
+
+step Blisters on the Land
+  zone map 1437    # Wetlands
+  kill 1040 "Fen Creeper" x12 quest 275.1 @24.3,30.9 map 1437 live
+
+step Rethiel the Greenwarden
+  zone map 1437    # Wetlands
+  turnin 275 "Blisters on the Land" npc 1244 @56.2,40.5 map 1437 live
+  accept 95646 "Horrors in the Highland" npc 1244 @56.2,40.5 map 1437 live
+
+step Quest in Ashenvale to level 26
+  zone map 1440    # Ashenvale
+  when level<26
+  tip Next up at level 28.1: Excavation Site: Wetlands. For your level, open Polestar's guide "Ashenvale, Stonetalon Mountains & Wetlands" (23-26) and come back at 26.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 8 runs from 24.1 to 26 (an estimate).
+  goto 34.4,48 "Astranaar" r 80 live optional
+  level 26
+
+step Quest in Redridge Mountains to level 27.5
+  zone map 1433    # Redridge Mountains
+  when level<27.5
+  tip Next up at level 28.1: Excavation Site: Wetlands. For your level, open Polestar's guide "Duskwood & Redridge Mountains" (25-28) and come back at 27.5.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 8 runs from 26 to 27.5 (an estimate).
+  goto 25.5,59.4 "Lakeshire" r 80 live optional
+  level 27.5
+
+step Quest in Duskwood to level 28.1
+  zone map 1431    # Duskwood
+  when level<28.1
+  tip Next up at level 28.1: Excavation Site: Wetlands. For your level, open Polestar's guide "Duskwood" (27-29) and come back at 28.1.
+  tip Rather stay inside? Repeat Blackfathom Deeps: about 4 runs from 27.5 to 28.1 (an estimate).
+  goto 77.5,44.3 "Darkshire" r 80 live optional
+  level 28.1
+
+step Excavation Site: Wetlands
+  zone map 1437    # Wetlands
+  tip Two friends wait inside, and each gives a follow-up you can finish on the same run.
+  enter "Excavation Site: Wetlands" @50.7,61.1 map 1437 live
+
+step Inside Excavation Site: Wetlands
+  zone map 1437    # Wetlands
+  complete 98815 "Highland Hides" @50.7,61.1 map 1437 live group 5
+  complete 95646 "Horrors in the Highland" @50.7,61.1 map 1437 live group 5
+  complete 95647 "Lost in the Thicket Things" @50.7,61.1 map 1437 live group 5
+  turnin 95647 "Lost in the Thicket Things" npc 262681 @50.7,61.1 map 1437 live
+  accept 95809 "Heartwoven" npc 262681 @50.7,61.1 map 1437 live optional
+  turnin 95772 "Songblade Search" npc 262465 @50.7,61.1 map 1437 live
+  accept 95795 "Fallen in the Fen" npc 262465 @50.7,61.1 map 1437 live optional
+  accept 95810 "Lost Relic Carry" item 270865 @50.7,61.1 map 1437 live optional
+  complete 95810 "Lost Relic Carry" @50.7,61.1 map 1437 live group 5 optional
+
+step Rethiel the Greenwarden
+  zone map 1437    # Wetlands
+  turnin 95646 "Horrors in the Highland" npc 1244 @56.2,40.5 map 1437 live
+
+step Prospector Whelgar
+  zone map 1437    # Wetlands
+  when onquest 95810
+  turnin 95810 "Lost Relic Carry" npc 1077 @38.7,52.3 map 1437 live
+
+step Caitlin Grassman
+  zone map 1437    # Wetlands
+  when onquest 95809
+  turnin 95809 "Heartwoven" npc 1480 @11.8,58.7 map 1437 live
+
+step James Halloran
+  zone map 1437    # Wetlands
+  turnin 98815 "Highland Hides" npc 2094 @8.4,55.8 map 1437 live
+
+step Dorin Songblade
+  zone map 1433    # Redridge Mountains
+  when onquest 95795
+  turnin 95795 "Fallen in the Fen" npc 956 @25.55,46.62 map 1433 live
