@@ -105,6 +105,12 @@ step King Magni Bronzebeard
   turnin 96393 "Old Ironforge Incursion" npc 2784 @39.3,55.9 map 1455 live
   turnin 98423 "The Treaty of Understanding" npc 2784 @39.3,55.9 map 1455 live
 
+step Reach level 15
+  zone map 1455    # Ironforge
+  when level<15
+  tip Speak with Shoni needs level 15. Repeat The Hall of Thanes or quest in Westfall for the last bit.
+  level 15
+
 step Gnoarn
   zone map 1455    # Ironforge
   accept 2041 "Speak with Shoni" npc 6569 @69.3,50.7 map 1455 live
@@ -186,6 +192,10 @@ step Gryan Stoutmantle
 step The Defias Traitor
   zone map 1436    # Westfall
   accept 155 "The Defias Brotherhood" npc 467 @55.6,47.4 map 1436 live
+
+step Escort the Defias Traitor
+  zone map 1436    # Westfall
+  complete 155 "The Defias Brotherhood"
 
 step Gryan Stoutmantle
   zone map 1436    # Westfall

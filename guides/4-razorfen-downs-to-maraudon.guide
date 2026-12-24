@@ -143,20 +143,36 @@ step Carving a Path
 step Sergeant Riftan
   zone map 2548    # Riverglades
   turnin 94889 "Carving a Path" npc 258023 @30.6,49.1 map 2548 live
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  when group 94890
+  tip Opens Twilight Mementos and Eye of Mugg in Krol'dok Stronghold.
   accept 94890 "Bring Me His Head" npc 258023 @30.6,49.1 map 2548 live
 
 step A Small Favor
   zone map 2548    # Riverglades
   kill 258652 "Twilight Thrall captured" x1 quest 94907.1 @26.6,47.7 map 2548 live
+
+step Bring Me His Head
+  zone map 2548    # Riverglades
+  when group 94890
+  tip Overlord Kilgar is elite: grouping up is advised.
   collect 265837 "Kilgar's Head" x1 quest 94890.1 @26.5,44.4 map 2548 live
 
 step Sergeant Riftan
   zone map 2548    # Riverglades
+  when onquest 94890
   turnin 94890 "Bring Me His Head" npc 258023 @30.6,49.1 map 2548 live
+
+step Sergeant Riftan
+  zone map 2548    # Riverglades
+  when turnedin 94890
   accept 94983 "Twilight Mementos" npc 258023 @30.6,49.1 map 2548 live
 
 step Demar Brant
   zone map 2548    # Riverglades
+  when turnedin 94890
   accept 94982 "Eye of Mugg" npc 257558 @66.6,81 map 2548 live
 
 step Ashe Amberhall
@@ -206,6 +222,7 @@ step Inside Krol'dok Stronghold
 
 step Sergeant Riftan
   zone map 2548    # Riverglades
+  when onquest 94983
   turnin 94983 "Twilight Mementos" npc 258023 @30.6,49.1 map 2548 live
 
 step Prospector Stormpike
@@ -259,6 +276,7 @@ step Ashe Amberhall
 
 step Demar Brant
   zone map 2548    # Riverglades
+  when onquest 94982
   turnin 94982 "Eye of Mugg" npc 257558 @66.6,81 map 2548 live
 
 step Alphonse Dumas

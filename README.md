@@ -42,7 +42,7 @@ the same stretch would take. Already high enough? It goes straight to the door.
 | Blackrock Depths | 54.7 | 9 | 11,600 | 1.9 |
 | Blackrock Depths, second run | 54.7 | 1 | 0 | none |
 | Blackmaw Hold | 55 | 5 | 600 | none |
-| Dire Maul | 54 | 5 (+1 Warrior or Druid) | 0 | none |
+| Dire Maul | 54 | 3 (+2 from level 56, +1 Warrior or Druid) | 0 | none |
 | Blackrock Spire | 55.7 | 6 | 0 | none |
 | Stratholme | 58 | 5 | 6,600 | 1.1 |
 | Scholomance | 58 | 3 | 0 | none |
@@ -66,8 +66,16 @@ Report problems here, not to Polestar.
 
 ## For authors
 
-`forge guide lint` checks the guides and `forge release pack` builds the zip.
-Every push is linted against the full game data; a tag such as `v0.1.0` that
-matches `version` in `pack.json` publishes a release.
+`forge guide lint` checks the guides. To publish a new version to
+[polestar.guide](https://polestar.guide), raise `version` in `pack.json`,
+commit it, and push a tag with the same version:
+
+```sh
+git tag -a v1.2.0 -m "What changed in this version"
+git push origin v1.2.0
+```
+
+GitHub Actions uploads the guides, and the tag's message becomes the release
+notes.
 
 Licence: CC-BY-4.0 (see `LICENSE`).
