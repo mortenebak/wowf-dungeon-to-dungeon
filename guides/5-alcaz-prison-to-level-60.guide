@@ -74,11 +74,11 @@ step Quest in Felwood to level 50, 90% XP
 step Alcaz Prison
   zone map 1445    # Dustwallow Marsh
   tip Mason Connery inside gives two quests. His treasure is buried back in Westfall.
-  enter "Alcaz Prison" @75.4,13.9 map 1445 live
+  enter "Alcaz Island" @75.4,13.9 map 1445 live
 
 step Inside Alcaz Prison
   zone map 1445    # Dustwallow Marsh
-  complete 95262 "The Secret Prison" @75.4,13.9 map 1445 live group 5 optional
+  turnin 95262 "The Secret Prison" object 630604 @75.4,13.9 map 1445 live group 5 optional
   complete 96381 "A Bit of Wet Work" @75.4,13.9 map 1445 live group 5
   complete 96772 "The Dragon's Journal" @75.4,13.9 map 1445 live group 5
   accept 96335 "The Man in the Iron Chains" npc 264770 @75.4,13.9 map 1445 live optional
@@ -236,17 +236,31 @@ step Torwa Pathfinder
   zone map 1446    # Tanaris
   only Druid
   turnin 9052 "Bloodpetal Poison" npc 9619 @27.5,42.7 map 1446 live
-  accept 9051 "Toxic Test" npc 9619 @27.5,42.7 map 1446 live
-
-step Toxic Test
-  zone map 1441    # Thousand Needles
-  only Druid
-  kill 6498 "Devilsaur" x1 quest 9051.1 @4.3,98.8 map 1441 live
 
 step Torwa Pathfinder
   zone map 1446    # Tanaris
   only Druid
+  when group 9051
+  tip Opens A Better Ingredient in Sunken Temple.
+  accept 9051 "Toxic Test" npc 9619 @27.5,42.7 map 1446 live
+
+step Toxic Test
+  zone map 1449    # Un'Goro Crater
+  only Druid
+  when group 9051
+  tip Devilsaur is elite: grouping up is advised.
+  kill 6498 "Devilsaur" x1 quest 9051.1
+
+step Torwa Pathfinder
+  zone map 1446    # Tanaris
+  only Druid
+  when onquest 9051
   turnin 9051 "Toxic Test" npc 9619 @27.5,42.7 map 1446 live
+
+step Torwa Pathfinder
+  zone map 1446    # Tanaris
+  only Druid
+  when turnedin 9051
   accept 9053 "A Better Ingredient" npc 9619 @27.5,42.7 map 1446 live
 
 step Quest in Searing Gorge to level 49, 60% XP
@@ -309,6 +323,8 @@ step Fallen Hero of the Horde
 
 step Jalinda Sprig
   zone map 1428    # Burning Steppes
+  when group 4262
+  tip Opens Incendius! in Blackrock Depths.
   accept 4262 "Overmaster Pyron" npc 9561 @85.3,69.9 map 1428 live
 
 step Franclorn Forgewright
@@ -320,6 +336,8 @@ step Franclorn Forgewright
 
 step Overmaster Pyron
   zone map 1427    # Searing Gorge
+  when group 4262
+  tip Overmaster Pyron is elite: grouping up is advised.
   kill 9026 "Overmaster Pyron" x1 quest 4262.1 @25.8,76.5 map 1427 live
 
 step Ragnar Thunderbrew
@@ -358,7 +376,12 @@ step Oralius
 
 step Jalinda Sprig
   zone map 1428    # Burning Steppes
+  when onquest 4262
   turnin 4262 "Overmaster Pyron" npc 9561 @85.3,69.9 map 1428 live
+
+step Jalinda Sprig
+  zone map 1428    # Burning Steppes
+  when turnedin 4262
   accept 4263 "Incendius!" npc 9561 @85.3,69.9 map 1428 live
 
 step Royal Historian Archesonus
@@ -380,6 +403,7 @@ step Yeh'kinya
 step Torwa Pathfinder
   zone map 1446    # Tanaris
   only Druid
+  when onquest 9053
   turnin 9053 "A Better Ingredient" npc 9619 @27.5,42.7 map 1446 live
 
 step Brohann Caskbelly
@@ -437,6 +461,7 @@ step Inside Blackrock Depths
 
 step Jalinda Sprig
   zone map 1428    # Burning Steppes
+  when onquest 4263
   turnin 4263 "Incendius!" npc 9561 @85.3,69.9 map 1428 live
 
 step Oralius
@@ -644,15 +669,22 @@ step Inside Dire Maul
   complete 7488 "Lethtendris's Web" @62.3,25.5 map 1444 live group 5
   complete 7441 "Pusillin and the Elder Azj'Tordin" @62.3,25.5 map 1444 live group 5
   complete 7482 "Elven Legends" @62.3,25.5 map 1444 live group 5
-  accept 7461 "The Madness Within" npc 14358 @62.3,25.5 map 1444 live optional
-  complete 7461 "The Madness Within" @62.3,25.5 map 1444 live group 5 optional
-  turnin 7461 "The Madness Within" npc 14358 @62.3,25.5 map 1444 live optional
-  accept 7462 "The Treasure of the Shen'dralar" npc 14358 @62.3,25.5 map 1444 live optional
-  turnin 7462 "The Treasure of the Shen'dralar" object 179517 @62.3,25.5 map 1444 live optional
   accept 7499 "Codex of Defense" item 18357 @62.3,25.5 map 1444 live optional only Warrior
   turnin 7499 "Codex of Defense" npc 14383 @62.3,25.5 map 1444 live optional only Warrior
   accept 7506 "The Emerald Dream..." item 18364 @62.3,25.5 map 1444 live optional only Druid
   turnin 7506 "The Emerald Dream..." npc 14381 @62.3,25.5 map 1444 live optional only Druid
+
+step Inside Dire Maul, from level 56
+  zone map 1444    # Feralas
+  when level>=56
+  when group 7461
+  tip The Ancient in the West wing gives these two at level 56.
+  level 56
+  accept 7461 "The Madness Within" npc 14358 @62.3,25.5 map 1444 live
+  complete 7461 "The Madness Within" @62.3,25.5 map 1444 live group 5
+  turnin 7461 "The Madness Within" npc 14358 @62.3,25.5 map 1444 live
+  accept 7462 "The Treasure of the Shen'dralar" npc 14358 @62.3,25.5 map 1444 live
+  turnin 7462 "The Treasure of the Shen'dralar" object 179517 @62.3,25.5 map 1444 live
 
 step Azj'Tordin
   zone map 1444    # Feralas

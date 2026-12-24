@@ -274,9 +274,9 @@ step Brother Anton
   accept 261 "Down the Scarlet Path" npc 1182 @41,83 map 1442 live
 
 step Down the Scarlet Path
-  zone map 2652    # Shen'dralas
+  zone map 1443    # Desolace
   tip Long kill quest, but it opens a 15,300 XP quest in the Monastery.
-  kill 11561 "Undead Ravager" x30 quest 261.1 @32.9,25.3 map 2652 live
+  kill 11561 "Undead Ravager" x30 quest 261.1
 
 step Brother Anton
   zone map 1442    # Stonetalon Mountains
@@ -412,7 +412,7 @@ step Quest in Arathi Highlands to level 37, 70% XP
 step The Drowned City
   zone map 1434    # Stranglethorn Vale
   tip The door is off the coast of northern Stranglethorn.
-  enter "The Drowned City" @21.6,27.7 map 1434 live
+  enter "Sunken Hollow" @21.6,27.7 map 1434 live
 
 step Inside The Drowned City
   zone map 1434    # Stranglethorn Vale
